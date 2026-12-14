@@ -1,0 +1,22 @@
+method,edge_set,n_edges,common_directed,native_directed,common_correct,native_correct,delta_native_minus_common,same,opposite,lost,new,both_undirected,not_testable,native_graph_defined,native_graph_proxy,common_ms,native_ms
+BurstKin,T1,20,18,17,15,14,-1,17,0,1,0,2,0,True,False,exact-30 Ms,field Ms (BurstKin native moment)
+BurstKin,early6,6,6,6,6,6,0,6,0,0,0,0,0,True,False,exact-30 Ms,field Ms (BurstKin native moment)
+BurstKin,PAGA54,54,42,41,40,40,0,40,0,2,1,11,0,True,False,exact-30 Ms,field Ms (BurstKin native moment)
+scVelo_stochastic,T1,20,10,13,9,12,3,8,0,2,5,5,0,True,False,exact-30 Ms,scVelo native moments Ms
+scVelo_stochastic,early6,6,5,5,5,5,0,5,0,0,0,1,0,True,False,exact-30 Ms,scVelo native moments Ms
+scVelo_stochastic,PAGA54,54,37,39,28,31,3,33,0,4,6,11,0,True,False,exact-30 Ms,scVelo native moments Ms
+scVelo_deterministic,T1,20,14,13,13,12,-1,11,0,3,2,4,0,True,False,exact-30 Ms,scVelo native moments Ms
+scVelo_deterministic,early6,6,6,6,6,6,0,6,0,0,0,0,0,True,False,exact-30 Ms,scVelo native moments Ms
+scVelo_deterministic,PAGA54,54,37,36,30,30,0,31,0,6,5,12,0,True,False,exact-30 Ms,scVelo native moments Ms
+scVelo_dynamical,T1,20,12,10,9,9,0,8,0,4,2,6,0,True,False,exact-30 Ms,scVelo native moments Ms
+scVelo_dynamical,early6,6,5,3,4,3,-1,3,0,2,0,1,0,True,False,exact-30 Ms,scVelo native moments Ms
+scVelo_dynamical,PAGA54,54,31,33,17,22,5,25,0,6,8,15,0,True,False,exact-30 Ms,scVelo native moments Ms
+velocyto,T1,20,12,15,10,13,3,12,0,0,3,5,0,True,False,exact-30 Ms,velocyto native Sx_sz
+velocyto,early6,6,4,5,4,5,1,4,0,0,1,1,0,True,False,exact-30 Ms,velocyto native Sx_sz
+velocyto,PAGA54,54,39,37,30,29,-1,33,0,6,4,11,0,True,False,exact-30 Ms,velocyto native Sx_sz
+UniTVelo,T1,20,13,15,9,9,0,13,0,0,2,5,0,True,False,exact-30 Ms,UniTVelo native moments Ms
+UniTVelo,early6,6,5,5,4,4,0,5,0,0,0,1,0,True,False,exact-30 Ms,UniTVelo native moments Ms
+UniTVelo,PAGA54,54,43,44,27,29,2,41,0,2,3,8,0,True,False,exact-30 Ms,UniTVelo native moments Ms
+cell2fate,T1,20,15,16,1,2,1,14,0,1,2,3,0,False,True,exact-30 Ms,exact-30 Ms (no method-native Ms exists)
+cell2fate,early6,6,4,5,0,0,0,4,0,0,1,1,0,False,True,exact-30 Ms,exact-30 Ms (no method-native Ms exists)
+cell2fate,PAGA54,54,41,43,7,8,1,39,0,2,4,9,0,False,True,exact-30 Ms,exact-30 Ms (no method-native Ms exists)

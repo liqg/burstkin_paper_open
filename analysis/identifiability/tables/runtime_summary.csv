@@ -1,0 +1,9 @@
+dataset,n_cells,n_genes,seconds,stage,device
+e14,1526,12062,728.9652206897736,component_sum,train CUDA / predict CPU; 16 threads
+gastrulation_full,89267,3000,970.2513447841629,component_sum,train CUDA / predict CPU; 16 threads
+nasc_seq2,8789,14642,989.6150217056274,component_sum,train CUDA / predict CPU; 16 threads
+nasc_velocity,8789,14642,1055.422529220581,component_sum,train CUDA / predict CPU; 16 threads
+pancreas,3692,11510,575.7601466178894,component_sum,train CUDA / predict CPU; 16 threads
+pbmc,11485,11917,1136.437119960785,component_sum,train CUDA / predict CPU; 16 threads
+gastrulation_sub300,35605,25608,1253.6,pipeline_total,train CUDA / predict CPU; 16 threads
+gastrulation_full,89267,3000,977.0754966344684,pipeline_total,train CUDA / predict CPU; 192 threads

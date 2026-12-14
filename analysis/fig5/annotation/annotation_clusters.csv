@@ -1,0 +1,22 @@
+cluster,n_cells,cell_type,major_type,ers_z_median,ers_z_mean,ers_state,note
+0,644,Cortex mature,Cortex,-0.09035680083286829,-0.10960127337557357,mixed,C0 mature/suberin; ERS mixed
+1,182,Endodermis ERS-,Endodermis,-0.8245960736831854,-0.7413008175381263,ERS-,C1 suberized
+2,257,Lateral root cap,Lateral root cap,0.517495531731756,0.389595199586333,ERS+,C2+C13
+3,510,Cortex ERS+,Cortex,0.6595831672325293,0.6035540209617712,ERS+,C3; ERS+; transitional
+4,152,Cortex ERS-,Cortex,-1.4911146621728593,-1.5420698491520335,ERS-,C4 mature/differentiated
+5,346,Xylem,Xylem,-0.030239409934067298,0.04527195494417598,mixed,C5+C17; metaxylem/protoxylem
+6,260,LRC/epidermis initial,LRC/epidermis initial,0.0333695367365896,-0.06340310043557988,mixed,C6
+7,201,Epidermis (trichoblast),Epidermis,-0.0298432273953844,-0.002299103085050803,mixed,C7
+8,741,Root cap/columella,Root cap/columella,0.4058279099592818,0.3864163152587129,ERS+,C8+C19
+9,603,Xylem pole pericycle,Xylem pole pericycle,0.0427016689230174,0.01749426691450285,mixed,C9
+10,71,Epidermis (atrichoblast),Epidermis,-0.1501284901566885,-0.009605281846401071,mixed,C10
+11,507,Quiescent center,Quiescent center,0.4591443581469379,0.37842310454166983,ERS+,C11+C12
+12,25,Quiescent center,Quiescent center,-0.4367462129441172,-0.3543252585948449,ERS-,C11+C12
+13,118,Lateral root cap,Lateral root cap,-2.124138115528197,-2.0416646001778433,ERS-,C2+C13
+14,108,Endodermis ERS+,Endodermis,-0.2132617284151296,-0.040243016459354845,mixed,C20+C14; C14 mixed
+15,126,Vascular initial,Vascular initial,-1.0842688644198066,-1.3277407980741276,ERS-,C15
+16,242,Cortex (early/meristematic),Cortex,-0.00873692371899745,-0.19634615315783677,mixed,"C16; ERS mixed; QC-adjacent, net QC->"
+17,163,Xylem,Xylem,0.186602289721005,-0.10261667446813486,mixed,C5+C17; metaxylem/protoxylem
+18,86,Phloem companion cell,Phloem companion cell,0.11659067812803639,-0.009218563384888233,mixed,C18
+19,38,Root cap/columella,Root cap/columella,-0.7835593098541156,-0.70914081102851,ERS-,C8+C19
+20,95,Endodermis ERS+,Endodermis,0.6060655431954224,0.6165831758020791,ERS+,C20+C14; C14 mixed

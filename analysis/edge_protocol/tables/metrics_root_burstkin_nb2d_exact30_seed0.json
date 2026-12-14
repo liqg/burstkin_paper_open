@@ -1,0 +1,93 @@
+{
+  "auc": 0.47,
+  "n_edges": 13,
+  "correct": 0,
+  "reverse": 0,
+  "undirected": 10,
+  "missing": 3,
+  "model": "NB2D",
+  "graph_method": "exact",
+  "n_top_genes": 2000,
+  "n_pca": 50,
+  "feature_n_neighbors": 200,
+  "velocity_n_neighbors": 30,
+  "max_epochs": 600,
+  "min_pcnt": 0.02,
+  "moment_norm": "per_layer",
+  "min_shared_counts": 20,
+  "min_r2": 0.01,
+  "min_gamma": 0.01,
+  "max_genes": 4000,
+  "field_smooth_w": 0.5,
+  "libsize_correction": false,
+  "seed": 0,
+  "deterministic": true,
+  "model_family": "NB2D",
+  "graph_key": "connectivities",
+  "smooth_graph_key": "connectivities",
+  "n_cells": 5475,
+  "n_genes": 23409,
+  "n_candidates": 7578,
+  "n_gate_pass": 2038,
+  "n_velocity_genes": 2038,
+  "cap_bound": false,
+  "exclude_ribo": false,
+  "target_sum": 1723.0,
+  "pipeline_runtime_s": 520.0,
+  "mean_cbd": 0.06855740058532939,
+  "n_edges_cbdir_evaluable": 9,
+  "edges": [
+    [
+      "Quiescent Center",
+      "Columella"
+    ],
+    [
+      "Quiescent Center",
+      "Lateral Root Cap"
+    ],
+    [
+      "Quiescent Center",
+      "Cortex"
+    ],
+    [
+      "Quiescent Center",
+      "Endodermis"
+    ],
+    [
+      "Quiescent Center",
+      "Trichoblast"
+    ],
+    [
+      "Quiescent Center",
+      "Atrichoblast"
+    ],
+    [
+      "Quiescent Center",
+      "Procambium"
+    ],
+    [
+      "Procambium",
+      "Protoxylem"
+    ],
+    [
+      "Procambium",
+      "Metaxylem"
+    ],
+    [
+      "Procambium",
+      "Protophloem"
+    ],
+    [
+      "Procambium",
+      "Metaphloem & Companion Cell"
+    ],
+    [
+      "Procambium",
+      "Xylem Pole Pericycle"
+    ],
+    [
+      "Procambium",
+      "Phloem Pole Pericycle"
+    ]
+  ]
+}

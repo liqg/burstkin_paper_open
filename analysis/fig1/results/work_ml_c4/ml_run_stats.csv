@@ -1,0 +1,11 @@
+metric,value
+ml_entered,9279
+ml_output_rows,9234
+ml_success,8986
+ml_timeout,246
+ml_failed_or_nonfinite,248
+ml_accepted_finite_positive,7739
+ml_accepted_pinned_bound,0
+comparison_genes,7675
+comparison_c3_enriched,367
+comparison_hl,1

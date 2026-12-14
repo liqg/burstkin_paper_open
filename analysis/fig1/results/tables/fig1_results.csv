@@ -1,0 +1,26 @@
+panel,claim,metric,value,n,comparison,source_file,notes
+a,Canonical NASC-seq2 clustering,cells,8789,8789,C0=2745; C1=1488; C2=1480; C3=1365; C4=1336; C5=275; C6=59; C7=41,results/tables/cluster8_sizes.csv,8 clusters; C6/C7 excluded from marker/ML panels
+a,Canonical NASC-seq2 clustering,clusters,8,8,C0=2745; C1=1488; C2=1480; C3=1365; C4=1336; C5=275; C6=59; C7=41,results/tables/cluster8_sizes.csv,Leiden res=0.55 on Fig3 exact30 graph; renumbered by size
+b,Cluster marker panel,C0 markers,Cd248; Postn,2,Fib-prog,results/tables/fig1_marker_panel.csv,15-gene panel updated 2026-11-20
+b,Cluster marker panel,C1 markers,Acta2; Tagln; Cnn1,3,MyoFib,results/tables/fig1_marker_panel.csv,15-gene panel updated 2026-11-20
+b,Cluster marker panel,C2 markers,Scx; Mkx; Prg4,3,Ten,results/tables/fig1_marker_panel.csv,15-gene panel updated 2026-11-20
+b,Cluster marker panel,C3 markers,Efemp2; Sned1; Bgn,3,Sec-Fib,results/tables/fig1_marker_panel.csv,15-gene panel updated 2026-11-20
+b,Cluster marker panel,C4 markers,Pclaf; Cdk1,2,Cyc,results/tables/fig1_marker_panel.csv,15-gene panel updated 2026-11-20
+b,Cluster marker panel,C5 markers,Mki67; Birc5,2,Cyc-Ten,results/tables/fig1_marker_panel.csv,15-gene panel updated 2026-11-20
+c,High-Moran genes deviate from the bulk burst size-frequency relation,Spearman rho,0.2501,12918,burst frequency vs burst size scatter,results/tables/fig1_key_numbers.csv,391 genes with Moran > 0.4 offset above the bulk relation
+c,High-Moran genes deviate from the bulk burst size-frequency relation,genes with Moran > 0.4,391,391,red points/contour,results/tables/fig1_key_numbers.csv,
+d,Spatial structure of representative genes,Moran's I Mki67,0.8822,8789,canonical exact30 graph,results/tables/fig1_key_numbers.csv,Mki67 structured; Zfp420 unstructured
+d,Spatial structure of representative genes,Moran's I Zfp420,-0.0029,8789,canonical exact30 graph,results/tables/fig1_key_numbers.csv,Mki67 structured; Zfp420 unstructured
+d,Spatial structure of representative genes,Moran's I Top2a,0.7651,8789,canonical exact30 graph,results/tables/fig1_key_numbers.csv,Mki67 structured; Zfp420 unstructured
+e,C4 ML refit: burst frequency,median ratio (C4 / pooled),1.0895,7675,C4 vs pooled,results/work_ml_c4/ml_comparison_summary.csv,C4 ML refit
+e,C4 ML refit: burst frequency,fraction above diagonal,0.6344,7675,C4 vs pooled,results/work_ml_c4/ml_comparison_summary.csv,
+e,C4 ML refit: burst frequency,one-sided Wilcoxon p,1.654e-162,7675,C4 > pooled,results/work_ml_c4/ml_comparison_summary.csv,
+e,C4 ML refit: burst frequency,Spearman rho,0.9050,7675,C4 vs pooled,results/work_ml_c4/ml_comparison_summary.csv,
+f,C4 ML refit: burst size,median ratio (C4 / pooled),1.0484,7675,C4 vs pooled,results/work_ml_c4/ml_comparison_summary.csv,C4 ML refit
+f,C4 ML refit: burst size,fraction above diagonal,0.5679,7675,C4 vs pooled,results/work_ml_c4/ml_comparison_summary.csv,
+f,C4 ML refit: burst size,one-sided Wilcoxon p,9.677e-64,7675,C4 > pooled,results/work_ml_c4/ml_comparison_summary.csv,
+f,C4 ML refit: burst size,Spearman rho,0.8318,7675,C4 vs pooled,results/work_ml_c4/ml_comparison_summary.csv,
+e,C4 ML refit: burst frequency in C4 DE genes,median ratio (C4 / pooled),2.7630,367,C4 DE vs pooled,results/work_ml_c4/ml_comparison.csv,367 C4 DE genes; 98.4% above diagonal
+e,C4 ML refit: burst frequency in C4 DE genes,fraction above diagonal,0.9837,367,C4 DE vs pooled,results/work_ml_c4/ml_comparison.csv,
+f,C4 ML refit: burst size in C4 DE genes,median ratio (C4 / pooled),1.0571,367,C4 DE vs pooled,results/work_ml_c4/ml_comparison.csv,no C4-specific BS shift
+f,C4 ML refit: burst size in C4 DE genes,fraction above diagonal,0.5559,367,C4 DE vs pooled,results/work_ml_c4/ml_comparison.csv,

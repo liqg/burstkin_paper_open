@@ -1,0 +1,35 @@
+row_0,E6.5,E6.75,E7.0,E7.25,E7.5,E7.75,E8.0,E8.25,E8.5
+Allantois,0,0,0,0,12,238,418,526,618
+Anterior Primitive Streak,0,13,577,396,74,1,0,1,0
+Blood progenitors 1,0,0,19,61,201,162,109,34,37
+Blood progenitors 2,0,0,24,2,268,940,983,156,87
+Cardiomyocytes,0,0,0,0,0,102,138,464,502
+Caudal Mesoderm,0,0,0,1,52,233,504,209,64
+Caudal epiblast,0,0,1,8,418,622,1020,183,0
+Caudal neurectoderm,0,0,0,0,71,288,458,91,0
+Def. endoderm,0,2,61,347,235,87,57,62,81
+Endothelium,0,0,0,0,1,85,174,358,466
+Epiblast,2276,856,5068,4155,924,98,0,0,0
+Erythroid1,0,0,0,0,2,582,1544,728,73
+Erythroid2,0,0,0,1,0,25,169,605,306
+Erythroid3,0,0,0,1,0,0,6,172,2518
+ExE mesoderm,0,0,10,74,141,316,488,651,814
+Forebrain/Midbrain/Hindbrain,0,0,0,0,0,166,153,1999,2536
+Gut,0,0,2,5,164,360,381,384,563
+Haematoendothelial progenitors,0,3,206,245,254,386,567,451,405
+Intermediate mesoderm,0,0,0,3,220,627,1370,838,414
+Mesenchyme,0,0,24,129,597,922,966,976,1016
+Mixed mesoderm,0,20,309,505,580,189,3,0,0
+NMP,0,0,0,0,0,12,66,1045,918
+Nascent mesoderm,4,138,1588,1944,645,101,0,0,0
+Neural crest,0,0,0,0,0,0,0,78,544
+Notochord,0,0,0,10,69,140,157,33,2
+PGC,0,3,35,54,68,87,54,34,21
+Paraxial mesoderm,0,0,0,0,90,409,857,1224,1177
+Pharyngeal mesoderm,0,0,0,0,111,419,830,844,804
+Primitive Streak,381,326,2957,2229,538,64,0,0,0
+Rostral neurectoderm,1,2,13,63,1036,1627,1569,384,9
+Somitic mesoderm,0,0,0,0,54,228,544,718,525
+Spinal cord,0,0,0,0,0,57,208,702,829
+Surface ectoderm,1,3,36,45,145,432,682,1070,1018
+Visceral endoderm,52,109,347,230,232,148,59,22,14

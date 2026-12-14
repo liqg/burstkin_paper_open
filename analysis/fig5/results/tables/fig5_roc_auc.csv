@@ -1,0 +1,9 @@
+method,n_edges,auc,correct,reverse,undirected,correct_at_1p3,correct_at_1p0
+BurstKin,18,1.0,17,0,1,17,18
+scVelo_stochastic,18,0.7561728395061729,11,4,3,11,13
+scVelo_dynamical,18,0.42592592592592593,7,7,4,7,8
+velocyto,18,0.5833333333333333,6,4,8,6,9
+UniTVelo,18,0.6080246913580246,8,8,2,8,9
+scVelo_deterministic,18,0.6574074074074074,5,4,9,5,11
+TopicVelo,18,0.2932098765432099,4,9,5,4,4
+cell2fate,18,0.48148148148148145,4,2,12,4,7

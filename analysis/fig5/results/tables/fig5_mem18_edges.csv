@@ -1,0 +1,163 @@
+method,graph,group,edge,E_ab,E_ba,ratio,status,n_a,n_b,primary,display
+BurstKin,field_graph,Cortex,Meristem->Elongation,0.9320924100000249,0.3269386532714462,2.8509703599535525,correct,173,361,True,BurstKin
+BurstKin,field_graph,Cortex,Elongation->Maturation,4.823286948761942,1.7794506018783476,2.7105483814333424,correct,361,414,True,BurstKin
+BurstKin,field_graph,Endodermis,Meristem->Elongation,23.826671313134124,1.0542095775048972,22.601455935855828,correct,87,90,True,BurstKin
+BurstKin,field_graph,Endodermis,Elongation->Maturation,5.470315636873897,2.1173859685160688,2.583523135702872,correct,90,291,True,BurstKin
+BurstKin,field_graph,Epidermis,Meristem->Elongation,19.9816967325874,5.660276874987431,3.530162423835808,correct,67,99,True,BurstKin
+BurstKin,field_graph,Epidermis,Elongation->Maturation,19.583026678499007,13.009191737764096,1.50532231926845,correct,99,101,True,BurstKin
+BurstKin,field_graph,LRC,Meristem->Elongation,13.49286115149252,9.438372477364997,1.4295749806283826,correct,63,220,True,BurstKin
+BurstKin,field_graph,LRC,Elongation->Maturation,9.775328838576089,3.8320184860908095,2.5509607727775547,correct,220,104,True,BurstKin
+BurstKin,field_graph,LRC_initial,Proximal->Distal,13.420209618992867,1.0757222150804788,12.4755345114713,correct,137,138,True,BurstKin
+BurstKin,field_graph,Xylem,Meristem->Elongation,7.997330593929811,1.998652548813533,4.001361116356764,correct,237,125,True,BurstKin
+BurstKin,field_graph,Xylem,Elongation->Maturation,19.50490840096068,3.895587017781301,5.006924068678496,correct,125,133,True,BurstKin
+BurstKin,field_graph,XPP,Meristem->Elongation,6.783042266232117,1.1928357371504363,5.686484781581174,correct,199,200,True,BurstKin
+BurstKin,field_graph,XPP,Elongation->Maturation,17.963359447606603,3.7776352707854266,4.755186289827221,correct,200,201,True,BurstKin
+BurstKin,field_graph,MCC,Meristem->Elongation,57.90526547255499,17.88494754060028,3.237653638128116,correct,28,29,True,BurstKin
+BurstKin,field_graph,MCC,Elongation->Maturation,122.15261628132596,24.62097918772709,4.96132242954073,correct,29,30,True,BurstKin
+BurstKin,field_graph,RootCap_early,Meristem->Elongation,5.08683887838758,4.742719177289183,1.072557469298675,undirected,98,211,True,BurstKin
+BurstKin,field_graph,RootCap_early,Elongation->Maturation,6.283751956623193,4.003067015110823,1.5697343893827445,correct,211,204,True,BurstKin
+BurstKin,field_graph,RootCap_PD,Proximal->Distal,15.29128461440838,6.8008141577794055,2.248449120891913,correct,114,116,True,BurstKin
+velocyto,field_graph,Cortex,Meristem->Elongation,0.4249882269248106,0.6748621744332155,1.5879549871686511,reverse,173,361,True,velocyto
+velocyto,field_graph,Cortex,Elongation->Maturation,3.798978947426768,4.335938246596782,1.1413430573322134,undirected,361,414,True,velocyto
+velocyto,field_graph,Endodermis,Meristem->Elongation,14.268112414796432,4.258132299869114,3.350791241323104,correct,87,90,True,velocyto
+velocyto,field_graph,Endodermis,Elongation->Maturation,2.861131646232145,3.1685664212427933,1.1074521598527325,undirected,90,291,True,velocyto
+velocyto,field_graph,Epidermis,Meristem->Elongation,19.91672193322212,7.628879461058072,2.6107008289864644,correct,67,99,True,velocyto
+velocyto,field_graph,Epidermis,Elongation->Maturation,23.6402508764576,18.196002086151875,1.2992002729241874,undirected,99,101,True,velocyto
+velocyto,field_graph,LRC,Meristem->Elongation,9.415149827686948,6.06582810328508,1.552162321017302,correct,63,220,True,velocyto
+velocyto,field_graph,LRC,Elongation->Maturation,5.97642008379479,4.813064772319259,1.2417078029296804,undirected,220,104,True,velocyto
+velocyto,field_graph,LRC_initial,Proximal->Distal,15.147519371141335,2.361407492844924,6.414614765574511,correct,137,138,True,velocyto
+velocyto,field_graph,Xylem,Meristem->Elongation,5.757235131025601,8.370742948322295,1.4539518984056363,reverse,237,125,True,velocyto
+velocyto,field_graph,Xylem,Elongation->Maturation,7.786740127717207,9.140265042222929,1.1738243337141554,undirected,125,133,True,velocyto
+velocyto,field_graph,XPP,Meristem->Elongation,7.311272404124516,5.524030398533696,1.3235394950153112,correct,199,200,True,velocyto
+velocyto,field_graph,XPP,Elongation->Maturation,8.694717339362318,9.44257063136306,1.086012375424224,undirected,200,201,True,velocyto
+velocyto,field_graph,MCC,Meristem->Elongation,58.17915186981272,57.60242878233493,1.010012131426907,undirected,28,29,True,velocyto
+velocyto,field_graph,MCC,Elongation->Maturation,50.78449648237154,68.33325160386335,1.345553393988722,reverse,29,30,True,velocyto
+velocyto,field_graph,RootCap_early,Meristem->Elongation,13.462020449693233,9.858709327515593,1.365495218742358,correct,98,211,True,velocyto
+velocyto,field_graph,RootCap_early,Elongation->Maturation,3.885708622939919,11.046930933062786,2.842964309738876,reverse,211,204,True,velocyto
+velocyto,field_graph,RootCap_PD,Proximal->Distal,7.873401586277343,9.772045218621043,1.241146550387176,undirected,114,116,True,velocyto
+UniTVelo,field_graph,Cortex,Meristem->Elongation,0.9913947148559364,0.0582679143160029,17.01441911030709,correct,173,361,True,UniTVelo
+UniTVelo,field_graph,Cortex,Elongation->Maturation,6.056238626741483,2.300257911955708,2.632851992493482,correct,361,414,True,UniTVelo
+UniTVelo,field_graph,Endodermis,Meristem->Elongation,11.74073189085682,1.9298712594430871,6.083686584484865,correct,87,90,True,UniTVelo
+UniTVelo,field_graph,Endodermis,Elongation->Maturation,2.177918862316242,0.3221558224430568,6.760451652868088,correct,90,291,True,UniTVelo
+UniTVelo,field_graph,Epidermis,Meristem->Elongation,9.0161849539705,21.613568713210988,2.3971966883502005,reverse,67,99,True,UniTVelo
+UniTVelo,field_graph,Epidermis,Elongation->Maturation,13.437021461557578,16.325245521595463,1.2149452591335737,undirected,99,101,True,UniTVelo
+UniTVelo,field_graph,LRC,Meristem->Elongation,6.947896370805802,4.741047003304254,1.4654772175773607,correct,63,220,True,UniTVelo
+UniTVelo,field_graph,LRC,Elongation->Maturation,2.685480466238144,6.453719588862513,2.403189920760425,reverse,220,104,True,UniTVelo
+UniTVelo,field_graph,LRC_initial,Proximal->Distal,14.815775562109105,2.808944530017734,5.274499159303643,correct,137,138,True,UniTVelo
+UniTVelo,field_graph,Xylem,Meristem->Elongation,2.178420560760688,10.103216082257742,4.637862983963839,reverse,237,125,True,UniTVelo
+UniTVelo,field_graph,Xylem,Elongation->Maturation,3.506446475456738,8.21851421252366,2.3438299343933786,reverse,125,133,True,UniTVelo
+UniTVelo,field_graph,XPP,Meristem->Elongation,5.743217026177681,8.998811300670733,1.5668590024813616,reverse,199,200,True,UniTVelo
+UniTVelo,field_graph,XPP,Elongation->Maturation,5.429337711517076,12.0062758141022,2.211370235569189,reverse,200,201,True,UniTVelo
+UniTVelo,field_graph,MCC,Meristem->Elongation,58.62759058598909,76.85061809906843,1.3108268194366886,reverse,28,29,True,UniTVelo
+UniTVelo,field_graph,MCC,Elongation->Maturation,44.93088544498234,72.2123224217318,1.6071867203720132,reverse,29,30,True,UniTVelo
+UniTVelo,field_graph,RootCap_early,Meristem->Elongation,12.539981682130223,3.6307824011199954,3.45379598575282,correct,98,211,True,UniTVelo
+UniTVelo,field_graph,RootCap_early,Elongation->Maturation,11.43872815515934,6.931957290208214,1.6501440612332103,correct,211,204,True,UniTVelo
+UniTVelo,field_graph,RootCap_PD,Proximal->Distal,10.5420931841739,8.749392473011214,1.2048943074267766,undirected,114,116,True,UniTVelo
+TopicVelo,field_graph,Cortex,Meristem->Elongation,0.6029911424353095,0.5984384255604992,1.0076076613405067,undirected,173,361,True,TopicVelo
+TopicVelo,field_graph,Cortex,Elongation->Maturation,3.630443710081385,4.891939875649384,1.3474771312566969,reverse,361,414,True,TopicVelo
+TopicVelo,field_graph,Endodermis,Meristem->Elongation,3.4644139373094736,4.254130465896517,1.227950973202801,undirected,87,90,True,TopicVelo
+TopicVelo,field_graph,Endodermis,Elongation->Maturation,1.1692795413219488,2.3860623857537537,2.0406261303914977,reverse,90,291,True,TopicVelo
+TopicVelo,field_graph,Epidermis,Meristem->Elongation,9.616801042071948,18.263634879669304,1.8991382685124565,reverse,67,99,True,TopicVelo
+TopicVelo,field_graph,Epidermis,Elongation->Maturation,6.548237292979488,17.693888109454765,2.7020841362033075,reverse,99,101,True,TopicVelo
+TopicVelo,field_graph,LRC,Meristem->Elongation,11.150501827929906,5.792910866155877,1.9248529945583777,correct,63,220,True,TopicVelo
+TopicVelo,field_graph,LRC,Elongation->Maturation,8.281038814085761,3.1093742655929524,2.6632492928626528,correct,220,104,True,TopicVelo
+TopicVelo,field_graph,LRC_initial,Proximal->Distal,4.291847155741655,11.875504079529348,2.766991378908319,reverse,137,138,True,TopicVelo
+TopicVelo,field_graph,Xylem,Meristem->Elongation,4.494048546198799,4.906584843557521,1.091796137295325,undirected,237,125,True,TopicVelo
+TopicVelo,field_graph,Xylem,Elongation->Maturation,5.055075969710577,6.826820225801552,1.3504881562032025,reverse,125,133,True,TopicVelo
+TopicVelo,field_graph,XPP,Meristem->Elongation,4.064153429144537,6.298005872148396,1.5496476651163396,reverse,199,200,True,TopicVelo
+TopicVelo,field_graph,XPP,Elongation->Maturation,6.248162569396883,9.537448401109586,1.526440500735916,reverse,200,201,True,TopicVelo
+TopicVelo,field_graph,MCC,Meristem->Elongation,63.37460084241135,38.8435249328116,1.6315357823995535,correct,28,29,True,TopicVelo
+TopicVelo,field_graph,MCC,Elongation->Maturation,91.4299829459979,53.8045374929258,1.6992987433080171,correct,29,30,True,TopicVelo
+TopicVelo,field_graph,RootCap_early,Meristem->Elongation,6.696108098860428,7.076808415289757,1.0568539681272646,undirected,98,211,True,TopicVelo
+TopicVelo,field_graph,RootCap_early,Elongation->Maturation,6.2003817623554704,7.158725456678159,1.1545620465083464,undirected,211,204,True,TopicVelo
+TopicVelo,field_graph,RootCap_PD,Proximal->Distal,3.1262295338568222,9.792546826064434,3.132382545814988,reverse,114,116,True,TopicVelo
+TopicVelo_TM,native_TM,Cortex,Meristem->Elongation,0.429775973907411,0.6944006607099762,1.615727036568998,reverse,173,361,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,Cortex,Elongation->Maturation,2.239423471091136,5.205755268747804,2.324596190023566,reverse,361,414,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,Endodermis,Meristem->Elongation,2.3466363017165737,3.5503074160490504,1.5129346688500416,reverse,87,90,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,Endodermis,Elongation->Maturation,0.6533229768215725,1.3939140478898924,2.1335757310592505,reverse,90,291,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,Epidermis,Meristem->Elongation,5.914657862263677,13.444636311508123,2.2731046536582844,reverse,67,99,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,Epidermis,Elongation->Maturation,6.069529022912492,14.380558938077282,2.369303925195946,reverse,99,101,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,LRC,Meristem->Elongation,6.792234184223796,4.371958847955479,1.5535906033059173,correct,63,220,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,LRC,Elongation->Maturation,2.605246899065925,2.725786963350504,1.04626819221157,undirected,220,104,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,LRC_initial,Proximal->Distal,2.541682710676904,6.447990313451367,2.536898207775955,reverse,137,138,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,Xylem,Meristem->Elongation,3.1780312904782364,3.5963533743830984,1.131629315657843,undirected,237,125,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,Xylem,Elongation->Maturation,3.449392601442952,6.212530063024222,1.8010504401341247,reverse,125,133,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,XPP,Meristem->Elongation,2.809566369385991,6.692488583984751,2.3820361237621674,reverse,199,200,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,XPP,Elongation->Maturation,4.378452216032515,8.91156242809987,2.035322526866579,reverse,200,201,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,MCC,Meristem->Elongation,51.22063298100513,32.48352264445796,1.5768189165205553,correct,28,29,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,MCC,Elongation->Maturation,60.97430178698144,42.27173965997404,1.4424365374467034,correct,29,30,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,RootCap_early,Meristem->Elongation,5.926581339871886,7.848578590153638,1.3243011679180463,reverse,98,211,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,RootCap_early,Elongation->Maturation,4.13934567745383,6.446953051422391,1.5574811948027505,reverse,211,204,True,TopicVelo (TM)
+TopicVelo_TM,native_TM,RootCap_PD,Proximal->Distal,3.796321579834306,11.821338311803633,3.1138927678301647,reverse,114,116,True,TopicVelo (TM)
+cell2fate,field_graph,Cortex,Meristem->Elongation,0.2304066287796541,0.1747510059634943,1.3184852785785186,correct,173,361,True,cell2fate
+cell2fate,field_graph,Cortex,Elongation->Maturation,3.048349301180592,3.2426243793251213,1.0637312390903788,undirected,361,414,True,cell2fate
+cell2fate,field_graph,Endodermis,Meristem->Elongation,6.670119402962576,3.6416104882457367,1.8316399912874133,correct,87,90,True,cell2fate
+cell2fate,field_graph,Endodermis,Elongation->Maturation,6.903469345173278,8.334840946238073,1.207340907809719,undirected,90,291,True,cell2fate
+cell2fate,field_graph,Epidermis,Meristem->Elongation,10.278218755716102,11.001678141192622,1.0703876228625877,undirected,67,99,True,cell2fate
+cell2fate,field_graph,Epidermis,Elongation->Maturation,10.412796042613683,15.666937527766583,1.5045850762514383,reverse,99,101,True,cell2fate
+cell2fate,field_graph,LRC,Meristem->Elongation,3.1437885280415614,2.171353953076734,1.4478471018448749,correct,63,220,True,cell2fate
+cell2fate,field_graph,LRC,Elongation->Maturation,9.47678790619659,7.941823064527638,1.1932761318399188,undirected,220,104,True,cell2fate
+cell2fate,field_graph,LRC_initial,Proximal->Distal,3.1094651118766,3.704647312200224,1.1914098338168595,undirected,137,138,True,cell2fate
+cell2fate,field_graph,Xylem,Meristem->Elongation,4.853290595693768,5.575064333643442,1.1487184259253072,undirected,237,125,True,cell2fate
+cell2fate,field_graph,Xylem,Elongation->Maturation,5.826172866117522,5.749828951952193,1.0132775974386872,undirected,125,133,True,cell2fate
+cell2fate,field_graph,XPP,Meristem->Elongation,2.61034193311128,2.709207719218714,1.037874649620939,undirected,199,200,True,cell2fate
+cell2fate,field_graph,XPP,Elongation->Maturation,3.5965472623568138,3.5942628917746786,1.0006355602388914,undirected,200,201,True,cell2fate
+cell2fate,field_graph,MCC,Meristem->Elongation,23.98205569472761,13.879041040563298,1.7279331925481691,correct,28,29,True,cell2fate
+cell2fate,field_graph,MCC,Elongation->Maturation,21.275779505565684,29.630634432449696,1.3926932465481892,reverse,29,30,True,cell2fate
+cell2fate,field_graph,RootCap_early,Meristem->Elongation,3.78437929086915,3.489803718709348,1.084410355396362,undirected,98,211,True,cell2fate
+cell2fate,field_graph,RootCap_early,Elongation->Maturation,4.312539007547783,4.67830609869092,1.0848147901973693,undirected,211,204,True,cell2fate
+cell2fate,field_graph,RootCap_PD,Proximal->Distal,4.191155318745338,5.026968832177563,1.199423178065955,undirected,114,116,True,cell2fate
+scVelo_deterministic,field_graph,Cortex,Meristem->Elongation,0.5237804137336288,0.2386715692113706,2.194565592644016,correct,173,361,True,scVelo (det.)
+scVelo_deterministic,field_graph,Cortex,Elongation->Maturation,4.443069429795861,3.927945346345288,1.1311433938178046,undirected,361,414,True,scVelo (det.)
+scVelo_deterministic,field_graph,Endodermis,Meristem->Elongation,11.81313132179154,2.892525635733381,4.084019576475213,correct,87,90,True,scVelo (det.)
+scVelo_deterministic,field_graph,Endodermis,Elongation->Maturation,1.841629155921113,3.116959668900933,1.6925012611140746,reverse,90,291,True,scVelo (det.)
+scVelo_deterministic,field_graph,Epidermis,Meristem->Elongation,19.579370061664104,9.35153723188234,2.093706048125634,correct,67,99,True,scVelo (det.)
+scVelo_deterministic,field_graph,Epidermis,Elongation->Maturation,23.3200777221844,13.04823343331308,1.787221070298034,correct,99,101,True,scVelo (det.)
+scVelo_deterministic,field_graph,LRC,Meristem->Elongation,7.405213092657932,5.898909353794455,1.2553529217896104,undirected,63,220,True,scVelo (det.)
+scVelo_deterministic,field_graph,LRC,Elongation->Maturation,2.44472307521802,3.5827148714771164,1.465489039554147,reverse,220,104,True,scVelo (det.)
+scVelo_deterministic,field_graph,LRC_initial,Proximal->Distal,10.818257020452066,4.911867516001649,2.202473292532598,correct,137,138,True,scVelo (det.)
+scVelo_deterministic,field_graph,Xylem,Meristem->Elongation,6.848369755024418,7.413833220804551,1.0825690618362525,undirected,237,125,True,scVelo (det.)
+scVelo_deterministic,field_graph,Xylem,Elongation->Maturation,8.062875209503739,12.971275496735254,1.6087655035818944,reverse,125,133,True,scVelo (det.)
+scVelo_deterministic,field_graph,XPP,Meristem->Elongation,7.045451282257683,5.509311419482393,1.2788261083486931,undirected,199,200,True,scVelo (det.)
+scVelo_deterministic,field_graph,XPP,Elongation->Maturation,8.697010604903712,9.99537168277602,1.1492882022174655,undirected,200,201,True,scVelo (det.)
+scVelo_deterministic,field_graph,MCC,Meristem->Elongation,64.67514971967327,52.00826856014067,1.2435551405616403,undirected,28,29,True,scVelo (det.)
+scVelo_deterministic,field_graph,MCC,Elongation->Maturation,71.01748501939151,69.3725055717031,1.023712268053922,undirected,29,30,True,scVelo (det.)
+scVelo_deterministic,field_graph,RootCap_early,Meristem->Elongation,12.587132414054809,10.08411587760003,1.2482137816379877,undirected,98,211,True,scVelo (det.)
+scVelo_deterministic,field_graph,RootCap_early,Elongation->Maturation,4.858797662326466,10.496459605239462,2.160299797339904,reverse,211,204,True,scVelo (det.)
+scVelo_deterministic,field_graph,RootCap_PD,Proximal->Distal,9.500611038305536,10.832883976768144,1.1402302370964366,undirected,114,116,True,scVelo (det.)
+scVelo_stochastic,field_graph,Cortex,Meristem->Elongation,0.8313031251509652,0.1839021828683785,4.520354854873804,correct,173,361,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,Cortex,Elongation->Maturation,4.942796216776442,3.59923957431709,1.3732890280620662,correct,361,414,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,Endodermis,Meristem->Elongation,11.261762176592825,1.860532520503645,6.0529778719182366,correct,87,90,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,Endodermis,Elongation->Maturation,1.99338050201675,3.2132155863845577,1.6119429196451314,reverse,90,291,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,Epidermis,Meristem->Elongation,18.853622052370948,9.10781286880044,2.070049343784344,correct,67,99,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,Epidermis,Elongation->Maturation,21.50258108058436,14.984584557861016,1.434980128915483,correct,99,101,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,LRC,Meristem->Elongation,7.436043428659718,5.107729475805449,1.4558412820967015,correct,63,220,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,LRC,Elongation->Maturation,3.841307189334396,3.643663477693662,1.0542431299846158,undirected,220,104,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,LRC_initial,Proximal->Distal,7.001330013111094,9.434933660611144,1.3475916208695695,reverse,137,138,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,Xylem,Meristem->Elongation,8.368206766701691,5.888438883638597,1.4211248400579122,correct,237,125,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,Xylem,Elongation->Maturation,9.05891345236795,13.593191953920718,1.5005322686207507,reverse,125,133,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,XPP,Meristem->Elongation,8.143543423134576,3.896465939584688,2.0899819347586983,correct,199,200,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,XPP,Elongation->Maturation,10.728670314104754,10.33031622527652,1.0385616548555918,undirected,200,201,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,MCC,Meristem->Elongation,63.29753731760928,35.840078688182615,1.7661104449103815,correct,28,29,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,MCC,Elongation->Maturation,92.06879956003591,57.82926247906323,1.5920797812935783,correct,29,30,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,RootCap_early,Meristem->Elongation,12.3643727864563,8.64962096478978,1.4294698966334192,correct,98,211,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,RootCap_early,Elongation->Maturation,6.333654256364723,10.220511624772609,1.613683224735856,reverse,211,204,True,scVelo (stoch.)
+scVelo_stochastic,field_graph,RootCap_PD,Proximal->Distal,9.286017089251128,12.0493762051156,1.2975828161099503,undirected,114,116,True,scVelo (stoch.)
+scVelo_dynamical,field_graph,Cortex,Meristem->Elongation,0.3090761152901418,0.2163772901190344,1.428412913019252,correct,173,361,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,Cortex,Elongation->Maturation,4.795177466498853,3.034812506446026,1.5800572379063822,correct,361,414,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,Endodermis,Meristem->Elongation,9.82753867678018,3.6345025446592127,2.703957021909763,correct,87,90,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,Endodermis,Elongation->Maturation,0.3517787229328115,2.239217152354433,6.365413842218411,reverse,90,291,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,Epidermis,Meristem->Elongation,17.449877349397898,10.445956282876503,1.6704911333012704,correct,67,99,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,Epidermis,Elongation->Maturation,20.809666061999025,10.78708597463304,1.929127672750095,correct,99,101,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,LRC,Meristem->Elongation,5.898398571064779,8.54479280414972,1.4486631754705608,reverse,63,220,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,LRC,Elongation->Maturation,1.13244852779463,3.8060572516076014,3.360909708646672,reverse,220,104,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,LRC_initial,Proximal->Distal,3.0484789080436343,11.357312675413285,3.7255670837827295,reverse,137,138,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,Xylem,Meristem->Elongation,8.966656693311648,4.705074531012299,1.9057416910635991,correct,237,125,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,Xylem,Elongation->Maturation,11.96934255088626,14.426750099740092,1.2053084819326083,undirected,125,133,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,XPP,Meristem->Elongation,9.089337999994829,5.407337635667235,1.680926661586808,correct,199,200,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,XPP,Elongation->Maturation,6.885294398232207,11.8331766716568,1.7186159352452608,reverse,200,201,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,MCC,Meristem->Elongation,59.41389622514592,55.38999423939229,1.0726467305333625,undirected,28,29,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,MCC,Elongation->Maturation,60.81247280945888,81.54141531951521,1.340866627394111,reverse,29,30,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,RootCap_early,Meristem->Elongation,12.320258995141414,13.446762740805072,1.0914350701643452,undirected,98,211,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,RootCap_early,Elongation->Maturation,3.631042106951941,11.153879550957743,3.071812229773564,reverse,211,204,True,scVelo (dyn.)
+scVelo_dynamical,field_graph,RootCap_PD,Proximal->Distal,7.690697336668074,9.69122833213134,1.2601234852820222,undirected,114,116,True,scVelo (dyn.)

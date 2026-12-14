@@ -1,0 +1,31 @@
+{
+  "config": {
+    "model_name": "NB2D",
+    "method": "exact",
+    "n_top_genes": 2000,
+    "n_pca": 50,
+    "feature_n_neighbors": 200,
+    "velocity_n_neighbors": 30,
+    "max_epochs": 600,
+    "min_pcnt": 0.02,
+    "moment_norm": "per_layer",
+    "min_shared_counts": 20,
+    "min_r2": 0.01,
+    "min_gamma": 0.01,
+    "max_genes": 4000,
+    "libsize_correction": false,
+    "field_smooth_w": 0.5,
+    "seed": 0,
+    "deterministic": true,
+    "n_threads": 64
+  },
+  "package": {
+    "version": "0.2.0"
+  },
+  "input": "download/Gastrulation/gastrulation.h5ad",
+  "input_sha256": "dd8e53a97e99b8fb4cb3053d256b897cc56fd9596301d18e87bf7fb839107b2a",
+  "shape": [
+    89267,
+    53801
+  ]
+}

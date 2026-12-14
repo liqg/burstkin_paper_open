@@ -1,0 +1,39 @@
+panel,claim,metric,value,n,comparison,source_file,notes
+a,NB2D local representation and amortised fit,schematic,network schematic,,kNN neighbourhood -> NB2D fit -> denoising,scripts/assemble_fig2.py,no data values in panel a
+b,Method-specific UMAPs preserve cluster structure,r kNN purity,0.8691,8789,k=15,results/tables/fig2_umap_purity.csv,method-specific embedding; canonical C0-C7 colours
+b,Method-specific UMAPs preserve cluster structure,b kNN purity,0.8765,8789,k=15,results/tables/fig2_umap_purity.csv,method-specific embedding; canonical C0-C7 colours
+b,Method-specific UMAPs preserve cluster structure,resampled kNN purity,0.8780,8789,k=15,results/tables/fig2_umap_purity.csv,method-specific embedding; canonical C0-C7 colours
+c,kNN@30 retention vs gene-scrambling baseline,r retention,0.2897,8789,vs Fig2 observed expression graph (HVG2000),results/tables/fig2_knn_retention.csv,effective_f=0.6933; panel c is zoomed to f>=0.6
+c,kNN@30 retention vs gene-scrambling baseline,b retention,0.3034,8789,vs Fig2 observed expression graph (HVG2000),results/tables/fig2_knn_retention.csv,effective_f=0.6821; panel c is zoomed to f>=0.6
+c,kNN@30 retention vs gene-scrambling baseline,resampled retention,0.1778,8789,vs Fig2 observed expression graph (HVG2000),results/tables/fig2_knn_retention.csv,effective_f=0.7989; panel c is zoomed to f>=0.6
+c,kNN@30 retention vs gene-scrambling baseline,baseline retention f=0.00,1.0000,8789,gene-shuffled baseline; full curve in this table,results/tables/fig2_knn_retention.csv,panel c shows f=0.75 and f=1.00
+c,kNN@30 retention vs gene-scrambling baseline,baseline retention f=0.25,0.7302,8789,gene-shuffled baseline; full curve in this table,results/tables/fig2_knn_retention.csv,panel c shows f=0.75 and f=1.00
+c,kNN@30 retention vs gene-scrambling baseline,baseline retention f=0.50,0.5270,8789,gene-shuffled baseline; full curve in this table,results/tables/fig2_knn_retention.csv,panel c shows f=0.75 and f=1.00
+c,kNN@30 retention vs gene-scrambling baseline,baseline retention f=0.75,0.2202,8789,gene-shuffled baseline; full curve in this table,results/tables/fig2_knn_retention.csv,panel c shows f=0.75 and f=1.00
+c,kNN@30 retention vs gene-scrambling baseline,baseline retention f=1.00,0.0034,8789,gene-shuffled baseline; full curve in this table,results/tables/fig2_knn_retention.csv,panel c shows f=0.75 and f=1.00
+d,Fitted NB2D moments match observed moments,mean slope,1.0292,14640,observed vs model,results/tables/fig2_gene_moments.csv,through origin
+d,Fitted NB2D moments match observed moments,mean Pearson R,0.9986,14640,observed vs model,results/tables/fig2_gene_moments.csv,through origin
+d,Fitted NB2D moments match observed moments,variance (log10) slope,0.9729,14642,observed vs model,results/tables/fig2_gene_moments.csv,log-log fit
+d,Fitted NB2D moments match observed moments,variance (log10) Pearson R,0.9817,14642,observed vs model,results/tables/fig2_gene_moments.csv,log-log fit
+e,Resampled moments match observed moments,mean slope,1.0306,14640,observed vs model,results/tables/fig2_gene_moments.csv,through origin
+e,Resampled moments match observed moments,mean Pearson R,0.9985,14640,observed vs model,results/tables/fig2_gene_moments.csv,through origin
+e,Resampled moments match observed moments,variance (log10) slope,1.0346,14642,observed vs model,results/tables/fig2_gene_moments.csv,log-log fit
+e,Resampled moments match observed moments,variance (log10) Pearson R,0.9832,14642,observed vs model,results/tables/fig2_gene_moments.csv,log-log fit
+f,BurstKin recovery exceeds strict-null background,nasc_seq2 real - null gap,0.2063,2021,real=0.2342; null=0.0279,denoising/results/tables/fig3_summary.csv,BurstKin highest gap in 4/4 datasets
+f,BurstKin recovery exceeds strict-null background,e14 real - null gap,0.2376,2081,real=0.2901; null=0.0525,denoising/results/tables/fig3_summary.csv,BurstKin highest gap in 4/4 datasets
+f,BurstKin recovery exceeds strict-null background,pbmc real - null gap,0.2491,2062,real=0.2720; null=0.0229,denoising/results/tables/fig3_summary.csv,BurstKin highest gap in 4/4 datasets
+f,BurstKin recovery exceeds strict-null background,pancreas real - null gap,0.2924,2035,real=0.3376; null=0.0453,denoising/results/tables/fig3_summary.csv,BurstKin highest gap in 4/4 datasets
+g,Net recovery (real - strict null),BurstKin mean gap,0.2464,4,4 datasets,denoising/results/tables/fig3_summary.csv,
+g,Net recovery (real - strict null),SAVER mean gap,0.1073,4,4 datasets,denoising/results/tables/fig3_summary.csv,
+g,Net recovery (real - strict null),ALRA mean gap,0.0634,4,4 datasets,denoising/results/tables/fig3_summary.csv,
+g,Net recovery (real - strict null),DCA mean gap,0.0570,4,4 datasets,denoising/results/tables/fig3_summary.csv,
+g,Net recovery (real - strict null),raw mean gap,0.0238,4,4 datasets,denoising/results/tables/fig3_summary.csv,
+g,Net recovery (real - strict null),MAGIC mean gap,0.0391,4,4 datasets,denoising/results/tables/fig3_summary.csv,
+h,Denoising recovers real but not null co-expression,real pair (Cisd2-Gsr) Pearson r,+0.1292,8789,raw,denoising/results/tables/gene_pairs.csv,null pair is the negative control
+h,Denoising recovers real but not null co-expression,real pair (Cisd2-Gsr) Pearson r,+0.9354,8789,BurstKin,denoising/results/tables/gene_pairs.csv,null pair is the negative control
+h,Denoising recovers real but not null co-expression,real pair (Cisd2-Gsr) Pearson r,+0.8788,8789,MAGIC,denoising/results/tables/gene_pairs.csv,null pair is the negative control
+h,Denoising recovers real but not null co-expression,real pair (Cisd2-Gsr) Pearson r,+0.6350,8789,SAVER,denoising/results/tables/gene_pairs.csv,null pair is the negative control
+h,Denoising recovers real but not null co-expression,null pair (Rer1-Trappc4) Pearson r,+0.0489,8789,raw,denoising/results/tables/gene_pairs.csv,null pair is the negative control
+h,Denoising recovers real but not null co-expression,null pair (Rer1-Trappc4) Pearson r,+0.0288,8789,BurstKin,denoising/results/tables/gene_pairs.csv,null pair is the negative control
+h,Denoising recovers real but not null co-expression,null pair (Rer1-Trappc4) Pearson r,+0.9064,8789,MAGIC,denoising/results/tables/gene_pairs.csv,null pair is the negative control
+h,Denoising recovers real but not null co-expression,null pair (Rer1-Trappc4) Pearson r,+0.5874,8789,SAVER,denoising/results/tables/gene_pairs.csv,null pair is the negative control

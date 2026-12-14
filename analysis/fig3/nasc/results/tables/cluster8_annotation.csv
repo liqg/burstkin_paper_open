@@ -1,0 +1,9 @@
+cluster,label,n_cells,positive_markers,negative_markers,evidence,velocity_role,notes
+C0,Fib-prog,2745,Cd248; Pi15; Postn; Loxl1; Pdgfra; Ly6a,Pi16; Dpp4; Pparg (weak),Wilcoxon top markers; cluster8_marker_panel_mean.csv,"source: C0->C3 (dE=0.944), C0->C1 (0.698)",Mixed ECM-remodeling fibroblast progenitor; not a classic Pi16/Dpp4 FAP
+C1,MyoFib,1488,Acta2; Tagln; Cnn1; Myl9; Tgfb2; Inhba,Myh11 (0.58); Des (0.14); Myocd (0.03),Wilcoxon top markers; cluster8_marker_panel_mean.csv,"target: C0->C1, C3->C1 (dE=0.248)","Myofibroblast, not SMC; contractile/TGF-beta program"
+C2,Ten,1480,Scx; Mkx; Prg4; Spp1; Anxa8; Htra1; Edil3; Gja1,Tnmd (0.04),Wilcoxon top markers; cluster8_marker_panel_mean.csv,"target: C5->C2 (dE=0.105, weak)",Tenocyte/tendon-like fibroblast
+C3,Sec-Fib,1365,Efemp2; Sned1; Bgn; Fstl1; C1r; C1s1; Saa3; Ccl2; Cxcl1; Cxcl5; Ccl8,Pi16; Dpp4,Wilcoxon top markers; cluster8_marker_panel_mean.csv,target: C0->C3 (dE=0.944); source: C3->C1 (dE=0.248),Secretory/inflammatory matrix fibroblast
+C4,Cyc,1336,Mki67; Top2a; Pclaf; Cdk1; Birc5; Ccna2,lineage markers lower than cycling program,Wilcoxon top markers; cluster8_marker_panel_mean.csv,weak exit: C4->C0 (dE=0.065; not in 4-edge set),"Cycling fibroblast, myofibroblast-primed; proliferative state"
+C5,Cyc-Ten,275,Mki67; Top2a; Pclaf; Scx; Mkx; Prg4; Spp1,low myo program,Wilcoxon top markers; cluster8_marker_panel_mean.csv,"source: C5->C2 (dE=0.105, weak)",Cycling tenocyte/tendon progenitor
+C6,—,59,Dkk3; Csrp2; Podnl1; Itga11; Adgrf5; Glipr1; Des,Pecam1; Cdh5; immune markers,Wilcoxon top markers; cluster8_marker_panel_mean.csv,excluded from edge analysis,"Pericyte/mural cell, not fibroblast; legend entry C6 only"
+C7,—,41,housekeeping/ribosome/mitochondria/ferritin genes,lineage markers; low Col1a1/Fn1,Wilcoxon top markers; cluster8_summary.csv,excluded from edge analysis,"Low-quality/undetermined; median library 34k, genes detected 0.28; legend entry C7 only"

@@ -1,0 +1,9 @@
+method,correct,reverse,undirected
+BurstKin,17,0,1
+velocyto,6,4,8
+UniTVelo,8,8,2
+TopicVelo,4,9,5
+cell2fate,4,2,12
+scVelo_stochastic,11,4,3
+scVelo_deterministic,5,4,9
+scVelo_dynamical,7,7,4

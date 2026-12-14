@@ -1,0 +1,4 @@
+feature,mean_knn_purity,median_knn_purity,k,n_cells,umap_kind,cluster_source
+r,0.8690788149833679,1.0,15,8789,method-specific feature embedding,Fig3 exact30 graph; Leiden res=0.55; majority-mapped; renumbered by size
+b,0.8764819502830505,1.0,15,8789,method-specific feature embedding,Fig3 exact30 graph; Leiden res=0.55; majority-mapped; renumbered by size
+resampled,0.8779686689376831,1.0,15,8789,method-specific feature embedding,Fig3 exact30 graph; Leiden res=0.55; majority-mapped; renumbered by size

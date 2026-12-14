@@ -1,0 +1,23 @@
+{
+  "no_velocity_used": true,
+  "source": {
+    "curated_edges": "analysis/paga_truth/inputs/curated_edges.csv",
+    "curated_edges_sha256": "816dd186c865c5f45ac0c56f0efdc561d5ee4b567b28ef212c6116bd59bc50cf",
+    "edge_table_54": "analysis/paga_truth/inputs/edge_table_54.csv",
+    "edge_table_54_sha256": "abe31e4c1fb02b6c8df8f03672de312bb6fe460c869a625622a06fe080b09ba0"
+  },
+  "copy": {
+    "curated_edges": "analysis/paga_truth/inputs/curated_edges.csv",
+    "curated_edges_sha256": "816dd186c865c5f45ac0c56f0efdc561d5ee4b567b28ef212c6116bd59bc50cf",
+    "edge_table_54": "analysis/paga_truth/inputs/edge_table_54.csv",
+    "edge_table_54_sha256": "abe31e4c1fb02b6c8df8f03672de312bb6fe460c869a625622a06fe080b09ba0"
+  },
+  "role_counts": {
+    "excluded": 25,
+    "primary": 20,
+    "secondary": 9
+  },
+  "stage_decisive": 33,
+  "stage_against_convention": 0.65,
+  "stage_note": "auc_ab = P(a later than b); stage_dir labels are not used"
+}

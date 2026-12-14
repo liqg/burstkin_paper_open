@@ -1,0 +1,21 @@
+dataset,edge_id,source,target,tier,direction_known,in_primary,in_secondary_T2
+gastr_sub300,1,NMP,Spinal cord,T1,true,true,false
+gastr_sub300,2,Nascent mesoderm,Mixed mesoderm,T1,true,true,false
+gastr_sub300,3,Visceral endoderm,Gut,T1,true,true,false
+gastr_sub300,4,Erythroid2,Erythroid3,T1,true,true,false
+gastr_sub300,5,Erythroid1,Erythroid2,T1,true,true,false
+gastr_sub300,6,Def. endoderm,Gut,T1,true,true,false
+gastr_sub300,7,Caudal neurectoderm,Spinal cord,T1,true,true,false
+gastr_sub300,8,Caudal epiblast,Caudal neurectoderm,T1,true,true,false
+gastr_sub300,9,NMP,Caudal Mesoderm,T1,true,true,false
+gastr_sub300,10,Blood progenitors 2,Erythroid1,T1,true,true,false
+gastr_sub300,11,Haematoendothelial progenitors,Blood progenitors 1,T1,true,true,false
+gastr_sub300,12,Blood progenitors 1,Blood progenitors 2,T1,true,true,false
+gastr_sub300,13,Anterior Primitive Streak,Def. endoderm,T1,true,true,false
+gastr_sub300,14,ExE mesoderm,Allantois,T1,true,true,false
+gastr_sub300,15,Forebrain/Midbrain/Hindbrain,Neural crest,T1,true,true,false
+gastr_sub300,16,Caudal epiblast,NMP,T1,true,true,false
+gastr_sub300,17,Pharyngeal mesoderm,Cardiomyocytes,T1,true,true,false
+gastr_sub300,18,Rostral neurectoderm,Forebrain/Midbrain/Hindbrain,T1,true,true,false
+gastr_sub300,19,Epiblast,Primitive Streak,T1,true,true,false
+gastr_sub300,20,Primitive Streak,Nascent mesoderm,T1,true,true,false

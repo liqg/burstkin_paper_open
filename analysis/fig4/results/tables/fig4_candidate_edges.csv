@@ -1,0 +1,4 @@
+source,target,E_ratio_2935,E_ratio_full,external_same_2935,external_opp_2935,external_undir_2935,in_PAGA54,experimental_evidence,evidence_strength,placement
+Nascent mesoderm,Intermediate mesoderm,3.685114383509655,4.274516984923805,0,0,7,False,T-GFPCreER (Taguchi 2014),strong,main
+Primitive Streak,Def. endoderm,6.206970699920595,11.416640459181137,0,1,6,False,Probst 2021 (DE in PS),strong,main
+Caudal epiblast,Intermediate mesoderm,6.102733389785065,6.940356314184891,0,1,6,False,NMP->IM indirect (Hayashi 2021),indirect,main_indirect

@@ -1,0 +1,25 @@
+dataset,n_cells,n_genes,stage,seconds,device
+nasc_seq2,8789,14642,preprocess,43.95560884475708,train CUDA / predict CPU; 16 threads
+nasc_seq2,8789,14642,train_600_steps,928.6559941768646,train CUDA / predict CPU; 16 threads
+nasc_seq2,8789,14642,predict,17.003418684005737,train CUDA / predict CPU; 16 threads
+e14,1526,12062,preprocess,18.4545636177063,train CUDA / predict CPU; 16 threads
+e14,1526,12062,train_600_steps,706.1400046348572,train CUDA / predict CPU; 16 threads
+e14,1526,12062,predict,4.370652437210083,train CUDA / predict CPU; 16 threads
+pbmc,11485,11917,preprocess,42.744117975234985,train CUDA / predict CPU; 16 threads
+pbmc,11485,11917,train_600_steps,1062.326152563095,train CUDA / predict CPU; 16 threads
+pbmc,11485,11917,predict,31.366849422454838,train CUDA / predict CPU; 16 threads
+pancreas,3692,11510,preprocess,21.217671871185303,train CUDA / predict CPU; 16 threads
+pancreas,3692,11510,train_600_steps,549.8017003536224,train CUDA / predict CPU; 16 threads
+pancreas,3692,11510,predict,4.740774393081665,train CUDA / predict CPU; 16 threads
+nasc_velocity,8789,14642,feature_graph,28.356018543243408,train CUDA / predict CPU; 16 threads
+nasc_velocity,8789,14642,train_600_steps,944.8082964420319,train CUDA / predict CPU; 16 threads
+nasc_velocity,8789,14642,predict,56.36841821670532,train CUDA / predict CPU; 16 threads
+nasc_velocity,8789,14642,velocity,22.9962899684906,train CUDA / predict CPU; 16 threads
+nasc_velocity,8789,14642,embedding,2.8935060501098633,train CUDA / predict CPU; 16 threads
+gastrulation_sub300,35605,25608,pipeline_total,1253.6,train CUDA / predict CPU; 16 threads
+gastrulation_full,89267,3000,read_h5ad,35.18444681446999,train CUDA / predict CPU; 192 threads
+gastrulation_full,89267,3000,feature_graph,24.619201032444835,train CUDA / predict CPU; 192 threads
+gastrulation_full,89267,3000,train_600_steps,824.0894405720755,train CUDA / predict CPU; 192 threads
+gastrulation_full,89267,3000,predict,9.53055448178202,train CUDA / predict CPU; 192 threads
+gastrulation_full,89267,3000,velocity,76.82770188339055,train CUDA / predict CPU; 192 threads
+gastrulation_full,89267,3000,pipeline_total,977.0754966344684,train CUDA / predict CPU; 192 threads

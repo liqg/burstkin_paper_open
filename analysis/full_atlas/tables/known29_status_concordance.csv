@@ -1,0 +1,8 @@
+status_full,status_sub300,n
+correct,correct,21
+correct,undirected,1
+reverse,reverse,1
+reverse,undirected,1
+undirected,correct,1
+undirected,reverse,1
+undirected,undirected,3

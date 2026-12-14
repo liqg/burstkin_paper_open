@@ -1,0 +1,2 @@
+scope,source_run,source_code,n_cells,n_velocity_genes,coherence,root_E_forward,root_E_reverse,root_E_ratio,root_status_t1p3,T1_correct,T1_reverse,T1_undirected,T1_paired_auc,early_six,PAGA54_directed,known29_correct_sub300,known29_reverse_sub300,known29_undirected_sub300,known29_correct,known29_reverse,known29_undirected
+full_atlas_89k,full_gastrulation_0.2.0,BurstKin 0.2.0; commit b76f17a + recorded diff,89267,3669,,1.855926426987482,0.824543458758595,2.250853375007913,correct,15,2,3,,,45,22,2,5,22,2,5

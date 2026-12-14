@@ -1,0 +1,62 @@
+analysis,method,comparator,metric,estimate,ci_low,ci_high,n_boot,n_units,coarse,notes
+pooled_edge_bootstrap,BurstKin,,pooled_auc,0.865234375,0.7373046875,0.97265625,10000,32,False,stratified edge bootstrap within dataset; same resampled edges for all methods; frozen paired-AUC statistic
+pooled_edge_bootstrap,BurstKin,,pooled_cbdir,0.2911389732101113,0.17801756682264538,0.39328188409929793,10000,32,False,stratified edge bootstrap within dataset; NaN CBDir edges excluded within each draw
+dataset_bootstrap,BurstKin,,mean_auc_rank,3.4,1.6,5.6,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,BurstKin,,auc_top3_count,3.0,1.0,5.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,BurstKin,,mean_cbdir_rank,2.6,1.2,4.0,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,BurstKin,,cbdir_top3_count,3.0,1.0,5.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,BurstKin,,mean_combined_rank,3.0,1.5,4.6,10000,5,True,"mean of the AUC and CBDir mean ranks; only five datasets, coarse"
+pooled_edge_bootstrap,scVelo,,pooled_auc,0.7080078125,0.5458984375,0.8662109375,10000,32,False,stratified edge bootstrap within dataset; same resampled edges for all methods; frozen paired-AUC statistic
+pooled_edge_bootstrap,scVelo,,pooled_cbdir,0.2110131579605894,0.04228779197618264,0.38371214466512726,10000,32,False,stratified edge bootstrap within dataset; NaN CBDir edges excluded within each draw
+dataset_bootstrap,scVelo,,mean_auc_rank,3.9,2.5,5.6,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,scVelo,,auc_top3_count,2.0,0.0,4.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,scVelo,,mean_cbdir_rank,4.6,2.8,6.4,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,scVelo,,cbdir_top3_count,2.0,0.0,4.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,scVelo,,mean_combined_rank,4.25,2.95,5.8,10000,5,True,"mean of the AUC and CBDir mean ranks; only five datasets, coarse"
+pooled_edge_bootstrap,scVelo_deterministic,,pooled_auc,0.748046875,0.57421875,0.8994140625,10000,32,False,stratified edge bootstrap within dataset; same resampled edges for all methods; frozen paired-AUC statistic
+pooled_edge_bootstrap,scVelo_deterministic,,pooled_cbdir,0.2175698330041077,0.068749660702846,0.36493243690482513,10000,32,False,stratified edge bootstrap within dataset; NaN CBDir edges excluded within each draw
+dataset_bootstrap,scVelo_deterministic,,mean_auc_rank,4.0,2.5,5.1,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,scVelo_deterministic,,auc_top3_count,1.0,0.0,3.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,scVelo_deterministic,,mean_cbdir_rank,5.0,3.8,6.2,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,scVelo_deterministic,,cbdir_top3_count,1.0,0.0,3.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,scVelo_deterministic,,mean_combined_rank,4.5,3.6500000000000004,5.35,10000,5,True,"mean of the AUC and CBDir mean ranks; only five datasets, coarse"
+pooled_edge_bootstrap,scVelo_dynamical,,pooled_auc,0.7412109375,0.578125,0.8798828125,10000,32,False,stratified edge bootstrap within dataset; same resampled edges for all methods; frozen paired-AUC statistic
+pooled_edge_bootstrap,scVelo_dynamical,,pooled_cbdir,0.1579448039453853,-0.024357487048959615,0.33391102468788036,10000,32,False,stratified edge bootstrap within dataset; NaN CBDir edges excluded within each draw
+dataset_bootstrap,scVelo_dynamical,,mean_auc_rank,3.6,2.0,6.0,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,scVelo_dynamical,,auc_top3_count,3.0,1.0,5.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,scVelo_dynamical,,mean_cbdir_rank,4.8,3.0,6.6,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,scVelo_dynamical,,cbdir_top3_count,2.0,0.0,4.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,scVelo_dynamical,,mean_combined_rank,4.2,2.7,6.2,10000,5,True,"mean of the AUC and CBDir mean ranks; only five datasets, coarse"
+pooled_edge_bootstrap,velocyto,,pooled_auc,0.6572265625,0.451171875,0.8271484375,10000,32,False,stratified edge bootstrap within dataset; same resampled edges for all methods; frozen paired-AUC statistic
+pooled_edge_bootstrap,velocyto,,pooled_cbdir,0.2695465413835151,0.17159038928592374,0.3654012428401724,10000,32,False,stratified edge bootstrap within dataset; NaN CBDir edges excluded within each draw
+dataset_bootstrap,velocyto,,mean_auc_rank,5.4,4.0,6.8,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,velocyto,,auc_top3_count,1.0,0.0,3.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,velocyto,,mean_cbdir_rank,3.6,2.0,5.4,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,velocyto,,cbdir_top3_count,3.0,1.0,5.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,velocyto,,mean_combined_rank,4.5,3.0,6.15,10000,5,True,"mean of the AUC and CBDir mean ranks; only five datasets, coarse"
+pooled_edge_bootstrap,UniTVelo,,pooled_auc,0.609375,0.4355224609375,0.7802734375,10000,32,False,stratified edge bootstrap within dataset; same resampled edges for all methods; frozen paired-AUC statistic
+pooled_edge_bootstrap,UniTVelo,,pooled_cbdir,0.1196839412883016,-0.06654351198846092,0.3154876895462475,10000,32,False,stratified edge bootstrap within dataset; NaN CBDir edges excluded within each draw
+dataset_bootstrap,UniTVelo,,mean_auc_rank,5.9,3.6,7.7,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,UniTVelo,,auc_top3_count,1.0,0.0,3.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,UniTVelo,,mean_cbdir_rank,5.6,3.0,7.8,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,UniTVelo,,cbdir_top3_count,1.0,0.0,3.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,UniTVelo,,mean_combined_rank,5.75,3.3,7.75,10000,5,True,"mean of the AUC and CBDir mean ranks; only five datasets, coarse"
+pooled_edge_bootstrap,cell2fate,,pooled_auc,0.759765625,0.58984375,0.9052734375,10000,32,False,stratified edge bootstrap within dataset; same resampled edges for all methods; frozen paired-AUC statistic
+pooled_edge_bootstrap,cell2fate,,pooled_cbdir,0.1020757665712828,0.06322083764864873,0.1464804725412073,10000,31,False,stratified edge bootstrap within dataset; NaN CBDir edges excluded within each draw
+dataset_bootstrap,cell2fate,,mean_auc_rank,3.2,1.8,4.8,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,cell2fate,,auc_top3_count,3.0,1.0,5.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,cell2fate,,mean_cbdir_rank,4.6,2.4,6.6,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,cell2fate,,cbdir_top3_count,2.0,0.0,4.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,cell2fate,,mean_combined_rank,3.9,2.6,5.199999999999999,10000,5,True,"mean of the AUC and CBDir mean ranks; only five datasets, coarse"
+pooled_edge_bootstrap,TopicVelo,,pooled_auc,0.5986328125,0.4111328125,0.7802734375,10000,32,False,stratified edge bootstrap within dataset; same resampled edges for all methods; frozen paired-AUC statistic
+pooled_edge_bootstrap,TopicVelo,,pooled_cbdir,0.1532683068908859,0.0023561903817131925,0.3040179204333117,10000,32,False,stratified edge bootstrap within dataset; NaN CBDir edges excluded within each draw
+dataset_bootstrap,TopicVelo,,mean_auc_rank,6.6,5.6,7.4,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,TopicVelo,,auc_top3_count,0.0,0.0,0.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,TopicVelo,,mean_cbdir_rank,5.2,3.4,7.0,10000,5,True,"average within-dataset ranks (ties fractional), equal dataset weights; only five datasets, coarse"
+dataset_bootstrap,TopicVelo,,cbdir_top3_count,1.0,0.0,3.0,10000,5,True,"datasets with average rank <= 3.0; only five datasets, coarse"
+dataset_bootstrap,TopicVelo,,mean_combined_rank,5.9,4.6,7.2,10000,5,True,"mean of the AUC and CBDir mean ranks; only five datasets, coarse"
+paired_difference,BurstKin,cell2fate,pooled_auc,0.10546875,-0.1220703125,0.3310546875,10000,32,False,BurstKin minus cell2fate; closest competitor = highest pooled AUC among the other methods; 95% interval includes 0
+paired_difference,BurstKin,velocyto,pooled_cbdir,0.021592431826596203,-0.12176090159801434,0.16372373147377023,10000,32,False,BurstKin minus velocyto; closest competitor = highest pooled CBDir among the other methods; 95% interval includes 0
+paired_difference,BurstKin,cell2fate,mean_auc_rank,0.19999999999999973,-2.8000000000000003,3.1999999999999997,10000,5,True,BurstKin minus cell2fate; closest competitor = best mean AUC rank among the other methods; 95% interval includes 0
+paired_difference,BurstKin,velocyto,mean_cbdir_rank,-1.0,-3.9999999999999996,2.0,10000,5,True,BurstKin minus velocyto; closest competitor = best mean CBDir rank among the other methods; 95% interval includes 0
+paired_difference,BurstKin,cell2fate,mean_combined_rank,-0.8999999999999999,-3.4000000000000004,1.6,10000,5,True,BurstKin minus cell2fate; closest competitor = best combined mean rank among the other methods; 95% interval includes 0

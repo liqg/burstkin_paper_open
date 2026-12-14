@@ -1,0 +1,55 @@
+edge_id,a,b,n_cells_a_sub300,n_cells_b_sub300,n_cells_a_full,n_cells_b_full,n_boundary_a_to_b,n_boundary_b_to_a,boundary_total,boundary_min,auc_ab,auc_sep,stage_dir,strict,loose,ambiguous,gray_other,set_category,strict_boundary_min,loose_boundary_min,stage_undirected
+1,Paraxial mesoderm,Pharyngeal mesoderm,1290,1311,3757,3008,544,464,1008,464,0.5481235116435137,0.5481235116435137,a_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+2,PGC,Surface ectoderm,356,1430,356,3432,177,130,307,130,0.1907816551426102,0.8092183448573897,b_earlier,True,True,False,False,STRICT,True,True,False
+3,NMP,Spinal cord,678,865,2041,1796,113,120,233,113,0.5245760899336431,0.5245760899336431,a_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+4,Mixed mesoderm,PGC,1112,356,1606,356,74,85,159,74,0.2650751395749087,0.7349248604250913,b_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+5,Mixed mesoderm,Nascent mesoderm,1112,1143,1606,4420,736,525,1261,525,0.6779243419755104,0.6779243419755104,a_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+6,Intermediate mesoderm,Somitic mesoderm,1423,1182,3472,2069,808,1028,1836,808,0.3634930441251478,0.6365069558748522,b_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+7,Gut,Visceral endoderm,1371,1166,1859,1213,141,236,377,141,0.9277508273957003,0.9277508273957003,a_earlier,True,True,False,False,STRICT,True,True,False
+8,ExE mesoderm,Intermediate mesoderm,1425,1423,2494,3472,674,659,1333,659,0.6132641149819474,0.6132641149819474,a_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+9,Erythroid2,Erythroid3,795,479,1106,2697,453,280,733,280,0.16661554161378156,0.8333844583862184,b_earlier,True,True,False,False,STRICT,True,True,False
+10,Erythroid1,Erythroid2,975,795,2929,1106,363,434,797,363,0.18837008724255852,0.8116299127574415,b_earlier,True,True,False,False,STRICT,True,True,False
+11,Endothelium,Haematoendothelial progenitors,860,1908,1084,2517,366,395,761,366,0.7589626700796209,0.7589626700796209,a_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+12,Def. endoderm,Notochord,885,411,932,411,157,134,291,134,0.26016833223687647,0.7398316677631236,b_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+13,Def. endoderm,Gut,885,1371,932,1859,267,344,611,267,0.16762525193525524,0.8323747480647448,b_earlier,True,True,False,False,STRICT,True,True,False
+14,Caudal neurectoderm,Spinal cord,750,865,908,1796,619,482,1101,482,0.08462393179164664,0.9153760682083534,b_earlier,True,True,False,False,STRICT,True,True,False
+15,Caudal neurectoderm,Rostral neurectoderm,750,1288,908,4704,387,364,751,364,0.614039462150499,0.614039462150499,a_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+16,Caudal epiblast,Caudal neurectoderm,1092,750,2252,908,466,408,874,408,0.4431530758757756,0.5568469241242244,b_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+17,Caudal Mesoderm,Somitic mesoderm,859,1182,1063,2069,225,202,427,202,0.3105671819862896,0.6894328180137104,b_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+18,Caudal Mesoderm,PGC,859,356,1063,356,92,82,174,82,0.7417593307049162,0.7417593307049162,a_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+19,Caudal Mesoderm,NMP,859,678,1063,2041,381,327,708,327,0.11561230890913139,0.8843876910908686,b_earlier,True,True,False,False,STRICT,True,True,False
+20,Caudal Mesoderm,Caudal epiblast,859,1092,1063,2252,541,639,1180,541,0.6536276315063938,0.6536276315063938,a_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+21,Blood progenitors 2,Erythroid1,1137,975,2460,2929,313,254,567,254,0.3121345418814379,0.6878654581185621,b_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+22,Blood progenitors 1,Haematoendothelial progenitors,623,1908,623,2517,406,498,904,406,0.3730035437994351,0.6269964562005649,b_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+23,Blood progenitors 1,Blood progenitors 2,623,1137,623,2460,464,245,709,245,0.3348608229260463,0.6651391770739536,b_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+24,Anterior Primitive Streak,Def. endoderm,689,885,1062,932,488,495,983,488,0.15454179901877582,0.8454582009812242,b_earlier,True,True,False,False,STRICT,True,True,False
+25,Allantois,ExE mesoderm,1150,1425,1812,2494,514,447,961,447,0.5362474796022596,0.5362474796022596,a_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+26,Forebrain/Midbrain/Hindbrain,Neural crest,919,378,4854,622,214,133,347,133,0.3198081735883953,0.6801918264116047,b_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+27,Blood progenitors 1,Endothelium,623,860,623,1084,95,140,235,95,0.10723244270965984,0.8927675572903402,b_earlier,True,True,False,False,STRICT,True,True,False
+28,Caudal epiblast,NMP,1092,678,2252,2041,292,318,610,292,0.03470669655716776,0.9652933034428323,b_earlier,True,True,False,False,STRICT,True,True,False
+29,Caudal Mesoderm,Intermediate mesoderm,859,1423,1063,3472,230,193,423,193,0.451138472109628,0.548861527890372,b_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+30,Cardiomyocytes,Pharyngeal mesoderm,840,1311,1206,3008,220,163,383,163,0.6335126781870788,0.6335126781870788,a_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+31,Forebrain/Midbrain/Hindbrain,Spinal cord,919,865,4854,1796,227,274,501,227,0.5464957608493167,0.5464957608493167,a_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+32,Anterior Primitive Streak,Primitive Streak,689,1564,1062,6495,225,157,382,157,0.5261670936211978,0.5261670936211978,a_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+33,ExE mesoderm,Mixed mesoderm,1425,1112,2494,1606,235,266,501,235,0.9526554889892654,0.9526554889892654,a_earlier,True,True,False,False,STRICT,True,True,False
+34,ExE mesoderm,Mesenchyme,1425,1653,2494,4630,401,429,830,401,0.5971117290568639,0.5971117290568639,a_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+35,Forebrain/Midbrain/Hindbrain,Rostral neurectoderm,919,1288,4854,4704,549,529,1078,529,0.9538347335741054,0.9538347335741054,a_earlier,True,True,False,False,STRICT,True,True,False
+36,Rostral neurectoderm,Surface ectoderm,1288,1430,4704,3432,352,639,991,352,0.1991182800334586,0.8008817199665414,b_earlier,True,True,False,False,STRICT,True,True,False
+37,Haematoendothelial progenitors,Mixed mesoderm,1908,1112,2517,1606,228,194,422,194,0.8239634248010168,0.8239634248010168,a_earlier,True,True,False,False,STRICT,True,True,False
+38,Intermediate mesoderm,Mixed mesoderm,1423,1112,3472,1606,286,229,515,229,0.969099711049004,0.969099711049004,a_earlier,True,True,False,False,STRICT,True,True,False
+39,Intermediate mesoderm,Pharyngeal mesoderm,1423,1311,3472,3008,263,284,547,263,0.3906645929594813,0.6093354070405187,b_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+40,Epiblast,Primitive Streak,1598,1564,13377,6495,808,966,1774,808,0.43917469939527726,0.5608253006047228,b_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+41,Intermediate mesoderm,PGC,1423,356,3472,356,43,71,114,43,0.760830221224046,0.760830221224046,a_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+42,Caudal epiblast,Spinal cord,1092,865,2252,1796,155,145,300,145,0.07285654523373433,0.9271434547662657,b_earlier,True,True,False,False,STRICT,True,True,False
+43,Allantois,Mesenchyme,1150,1653,1812,4630,226,174,400,174,0.6420000572139659,0.6420000572139659,a_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+44,Mesenchyme,Pharyngeal mesoderm,1653,1311,4630,3008,192,228,420,192,0.4041370240912642,0.5958629759087358,b_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+45,Mixed mesoderm,Pharyngeal mesoderm,1112,1311,1606,3008,144,136,280,136,0.019789382733631858,0.9802106172663682,b_earlier,True,True,False,False,STRICT,True,True,False
+46,Paraxial mesoderm,Somitic mesoderm,1290,1182,3757,2069,239,191,430,191,0.5303598258279406,0.5303598258279406,a_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+47,Gut,Surface ectoderm,1371,1430,1859,3432,146,56,202,56,0.4601934173948698,0.5398065826051301,b_earlier,False,False,True,False,AMBIGUOUS,False,False,False
+48,Caudal neurectoderm,Forebrain/Midbrain/Hindbrain,750,919,908,4854,120,169,289,120,0.057846042775021825,0.9421539572249782,b_earlier,True,True,False,False,STRICT,True,True,False
+49,Caudal epiblast,PGC,1092,356,2252,356,25,41,66,25,0.6454431267088431,0.6454431267088431,a_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+50,Nascent mesoderm,Primitive Streak,1143,1564,4420,6495,238,177,415,177,0.6083017218256995,0.6083017218256995,a_earlier,False,False,False,True,GRAY_OTHER,False,False,False
+51,Mixed mesoderm,Paraxial mesoderm,1112,1290,1606,3757,145,170,315,145,0.014011702853718307,0.9859882971462817,b_earlier,True,True,False,False,STRICT,True,True,False
+52,Rostral neurectoderm,Spinal cord,1288,865,4704,1796,106,164,270,106,0.06485926776055634,0.9351407322394436,b_earlier,True,True,False,False,STRICT,True,True,False
+53,Allantois,Haematoendothelial progenitors,1150,1908,1812,2517,85,109,194,85,0.7059862690876433,0.7059862690876433,a_earlier,False,True,False,False,LOOSE_ONLY,False,True,False
+54,Intermediate mesoderm,Paraxial mesoderm,1423,1290,3472,3757,174,144,318,144,0.33931818056371577,0.6606818194362842,b_earlier,False,True,False,False,LOOSE_ONLY,False,True,False

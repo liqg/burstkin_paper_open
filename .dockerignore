@@ -1,0 +1,7 @@
+# The build context must contain only the Dockerfile and docker/ inputs.
+# Analysis code, manuscripts, results/, tmp/ and raw data are bind-mounted at
+# run time and must never be baked into the image.
+*
+!Dockerfile
+!docker/
+!docker/**

@@ -1,0 +1,14 @@
+dataset,edge_id,source,target,tier,direction_known,in_primary,in_secondary_T2
+arabidopsis_root,1,Quiescent Center,Columella,T1,true,true,false
+arabidopsis_root,2,Quiescent Center,Lateral Root Cap,T1,true,true,false
+arabidopsis_root,3,Quiescent Center,Cortex,T1,true,true,false
+arabidopsis_root,4,Quiescent Center,Endodermis,T1,true,true,false
+arabidopsis_root,5,Quiescent Center,Trichoblast,T1,true,true,false
+arabidopsis_root,6,Quiescent Center,Atrichoblast,T1,true,true,false
+arabidopsis_root,7,Quiescent Center,Procambium,T1,true,true,false
+arabidopsis_root,8,Procambium,Protoxylem,T1,true,true,false
+arabidopsis_root,9,Procambium,Metaxylem,T1,true,true,false
+arabidopsis_root,10,Procambium,Protophloem,T1,true,true,false
+arabidopsis_root,11,Procambium,Metaphloem & Companion Cell,T1,true,true,false
+arabidopsis_root,12,Procambium,Xylem Pole Pericycle,T2,true,true,false
+arabidopsis_root,13,Procambium,Phloem Pole Pericycle,T2,true,true,false

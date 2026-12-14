@@ -1,0 +1,22 @@
+panel,item,value,unit,source
+a,n_cells,35605.0,cells,sub300 2935 field
+a,n_cell_types,34.0,types,sub300 2935 field
+a,n_stages,9.0,stages,sub300 2935 field
+c,n_known_edges,29.0,edges,paga_truth
+c,known_correct,22.0,edges,paga_truth
+c,known_reverse,2.0,edges,paga_truth
+c,known_undirected,5.0,edges,paga_truth
+d,known_edges,29.0,edges,paga_truth
+d,known_auc,0.926278,paired AUC,paga54_edge_auc.csv
+d,known_auc_lo,0.806153,paired AUC,paga54_edge_auc.csv
+d,known_auc_hi,0.998811,paired AUC,paga54_edge_auc.csv
+d,known_correct_excl_erythroid,22.0,edges,paga54_erythroid_boundary.csv
+d,known_reverse_excl_erythroid,0.0,edges,paga54_erythroid_boundary.csv
+d,known_undirected_excl_erythroid,5.0,edges,paga54_erythroid_boundary.csv
+d,known_auc_excl_erythroid,0.991770,paired AUC,paga54_erythroid_boundary.csv
+d,known_auc_excl_erythroid_lo,0.957442,paired AUC,paga54_erythroid_boundary.csv
+d,known_auc_excl_erythroid_hi,1.0,paired AUC,paga54_erythroid_boundary.csv
+e,n_methods,8.0,methods,fig4_methods.csv
+f,NM_IM_E_ratio_2935,3.685114383509655,ratio,fig4_candidate_edges.csv
+f,PS_DE_E_ratio_2935,6.206970699920595,ratio,fig4_candidate_edges.csv
+f,CE_IM_E_ratio_2935,6.102733389785065,ratio,fig4_candidate_edges.csv

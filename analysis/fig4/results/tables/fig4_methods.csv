@@ -1,0 +1,9 @@
+method,known_correct,known_reverse,known_undirected,source
+BurstKin_2935,22,2,5,edge_protocol
+scVelo_stochastic,20,3,6,sub300_native
+scVelo_deterministic,21,3,5,sub300_native
+scVelo_dynamical,18,4,7,sub300_native
+velocyto,22,3,4,sub300_native
+UniTVelo,18,8,3,sub300_native
+cell2fate,4,20,5,sub300_native
+TopicVelo,11,7,11,sub300_native

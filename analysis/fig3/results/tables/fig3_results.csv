@@ -1,0 +1,26 @@
+panel,claim,metric,value,n,comparison,source_file,notes
+a,NASC-seq2 canonical clustering,cells,8789,8789,8 clusters,nasc/results/tables/cluster8_summary.csv,C0-C5 analysed; C6 pericytes and C7 low-quality excluded
+a,NASC-seq2 canonical clustering,clusters,8,8,C0=2745; C1=1488; C2=1480; C3=1365; C4=1336; C5=275; C6=59; C7=41,nasc/results/tables/cluster8_summary.csv,cluster sizes
+b,PAGA edges oriented by velocity,C0->C1,E_ab=1.0245; E_ba=0.3265; dE=0.6980; ratio=3.138,,C0->C1,nasc/tables/paga_edges_direction_t0.05.csv,main directed edge; dE>0.1
+b,PAGA edges oriented by velocity,C0->C3,E_ab=1.0436; E_ba=0.0992; dE=0.9445; ratio=10.523,,C0->C3,nasc/tables/paga_edges_direction_t0.05.csv,main directed edge; dE>0.1
+b,PAGA edges oriented by velocity,C3->C1,E_ab=0.3049; E_ba=0.0565; dE=0.2484; ratio=5.395,,C3->C1,nasc/tables/paga_edges_direction_t0.05.csv,main directed edge; dE>0.1
+b,PAGA edges oriented by velocity,C5->C2,E_ab=0.5418; E_ba=0.4366; dE=0.1052; ratio=1.241,,C5->C2,nasc/tables/paga_edges_direction_t0.05.csv,main directed edge; dE>0.1
+b,PAGA edges oriented by velocity,C4->C0,E_ab=0.1543; E_ba=0.0893; dE=0.0650; ratio=1.729,,C4->C0,nasc/tables/paga_edges_direction_t0.05.csv,"weak: dE<0.1, not one of the four main edges"
+c,Per-dataset CBDir ranks,CBDir rank matrix,8 methods x 5 datasets,40,rank 1-8 within each dataset; ties *,results/tables/fig3_rank_matrix.csv,cell2fate bonemarrow CBDir 31/32; cell text = rank + value
+e,Per-dataset AUC ranks,AUC rank matrix,8 methods x 5 datasets,40,rank 1-8 within each dataset; ties *,results/tables/fig3_rank_matrix.csv,cell text = rank + value
+d,Pooled CBDir bar,pooled CBDir,0.2911,32,BurstKin (rank 1),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+d,Pooled CBDir bar,pooled CBDir,0.2695,32,velocyto (rank 2),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+d,Pooled CBDir bar,pooled CBDir,0.2176,32,scVelo_deterministic (rank 3),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+d,Pooled CBDir bar,pooled CBDir,0.2110,32,scVelo (rank 4),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+d,Pooled CBDir bar,pooled CBDir,0.1579,32,scVelo_dynamical (rank 5),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+d,Pooled CBDir bar,pooled CBDir,0.1533,32,TopicVelo (rank 6),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+d,Pooled CBDir bar,pooled CBDir,0.1197,32,UniTVelo (rank 7),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+d,Pooled CBDir bar,pooled CBDir,0.1021,31,cell2fate (rank 8),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+f,Pooled AUC bar,pooled auc,0.8652,32,BurstKin (rank 1),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+f,Pooled AUC bar,pooled auc,0.7598,32,cell2fate (rank 2),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+f,Pooled AUC bar,pooled auc,0.7480,32,scVelo_deterministic (rank 3),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+f,Pooled AUC bar,pooled auc,0.7412,32,scVelo_dynamical (rank 4),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+f,Pooled AUC bar,pooled auc,0.7080,32,scVelo (rank 5),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+f,Pooled AUC bar,pooled auc,0.6572,32,velocyto (rank 6),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+f,Pooled AUC bar,pooled auc,0.6094,32,UniTVelo (rank 7),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3
+f,Pooled AUC bar,pooled auc,0.5986,32,TopicVelo (rank 8),../benchmark/tables/final/pooled_macro.csv,pooled only; no macro value in Fig3

@@ -1,0 +1,257 @@
+dataset,edge_id,source,target,method,log_ratio,cbdir,cbdir_evaluable
+pancreas,119,Ductal,Ngn3 low EP,BurstKin,0.3166521138877151,0.07505438277685528,True
+pancreas,119,Ductal,Ngn3 low EP,scVelo,-0.0919885541176082,0.0522645315396823,True
+pancreas,119,Ductal,Ngn3 low EP,scVelo_deterministic,-0.1087392853510764,0.0592520004047596,True
+pancreas,119,Ductal,Ngn3 low EP,scVelo_dynamical,0.1100565079930995,-0.1203395810207587,True
+pancreas,119,Ductal,Ngn3 low EP,velocyto,-0.1462939358869304,0.1779106798143007,True
+pancreas,119,Ductal,Ngn3 low EP,UniTVelo,1.0075505799300428,0.1014592610302255,True
+pancreas,119,Ductal,Ngn3 low EP,cell2fate,0.0341791673353021,0.0789345952406548,True
+pancreas,119,Ductal,Ngn3 low EP,TopicVelo,-0.039412428590314,0.38006916337427893,True
+pancreas,120,Ngn3 high EP,Pre-endocrine,BurstKin,4.165543379606753,0.48745731578389767,True
+pancreas,120,Ngn3 high EP,Pre-endocrine,scVelo,1.817057037958792,0.6470565227472139,True
+pancreas,120,Ngn3 high EP,Pre-endocrine,scVelo_deterministic,1.838644395347983,0.6446802501778589,True
+pancreas,120,Ngn3 high EP,Pre-endocrine,scVelo_dynamical,1.9752845148913465,0.6094360026750733,True
+pancreas,120,Ngn3 high EP,Pre-endocrine,velocyto,2.7892379542259844,0.6694563114662475,True
+pancreas,120,Ngn3 high EP,Pre-endocrine,UniTVelo,3.4590709050154302,0.639896729287877,True
+pancreas,120,Ngn3 high EP,Pre-endocrine,cell2fate,0.5914206055356469,0.1802862232852597,True
+pancreas,120,Ngn3 high EP,Pre-endocrine,TopicVelo,0.9461553808176132,0.621814355091867,True
+pancreas,121,Ngn3 low EP,Ngn3 high EP,BurstKin,1.8396252354687583,0.769633961452566,True
+pancreas,121,Ngn3 low EP,Ngn3 high EP,scVelo,1.7096891925215536,0.7486351407305171,True
+pancreas,121,Ngn3 low EP,Ngn3 high EP,scVelo_deterministic,1.86654387549238,0.7631631687541248,True
+pancreas,121,Ngn3 low EP,Ngn3 high EP,scVelo_dynamical,3.0959387391366704,0.7508122956557834,True
+pancreas,121,Ngn3 low EP,Ngn3 high EP,velocyto,0.8601780830688025,-0.2908848617809286,True
+pancreas,121,Ngn3 low EP,Ngn3 high EP,UniTVelo,4.562853780932259,0.7691325754496445,True
+pancreas,121,Ngn3 low EP,Ngn3 high EP,cell2fate,0.6283667261406638,0.391876728002056,True
+pancreas,121,Ngn3 low EP,Ngn3 high EP,TopicVelo,1.0046400629457146,-0.03793819720791169,True
+pancreas,122,Pre-endocrine,Alpha,BurstKin,1.2172113350347356,0.4530861917423968,True
+pancreas,122,Pre-endocrine,Alpha,scVelo,0.2854753292568153,0.6347677375230837,True
+pancreas,122,Pre-endocrine,Alpha,scVelo_deterministic,-0.4939329433796409,0.1393680327382977,True
+pancreas,122,Pre-endocrine,Alpha,scVelo_dynamical,0.1426043535710307,0.3926153963955948,True
+pancreas,122,Pre-endocrine,Alpha,velocyto,0.0603022196711152,0.277053327678077,True
+pancreas,122,Pre-endocrine,Alpha,UniTVelo,2.61789726133271,0.6612975926325821,True
+pancreas,122,Pre-endocrine,Alpha,cell2fate,0.2541085437275235,0.1518041721049513,True
+pancreas,122,Pre-endocrine,Alpha,TopicVelo,0.4059338297426418,0.6324012393383969,True
+pancreas,123,Pre-endocrine,Beta,BurstKin,1.9963051522959907,0.6170747761602051,True
+pancreas,123,Pre-endocrine,Beta,scVelo,1.1605035154979213,0.6600635689348126,True
+pancreas,123,Pre-endocrine,Beta,scVelo_deterministic,2.105281006239565,0.6991820594320793,True
+pancreas,123,Pre-endocrine,Beta,scVelo_dynamical,3.4972055429860447,0.7278811219259771,True
+pancreas,123,Pre-endocrine,Beta,velocyto,1.5862453399890226,0.665349210882662,True
+pancreas,123,Pre-endocrine,Beta,UniTVelo,4.090122364708348,0.7221457934429524,True
+pancreas,123,Pre-endocrine,Beta,cell2fate,0.3092596609390435,0.0067702065899749,True
+pancreas,123,Pre-endocrine,Beta,TopicVelo,0.3604306571205086,0.782207582917422,True
+pancreas,124,Pre-endocrine,Delta,BurstKin,3.3551363826963643,0.6777150374948402,True
+pancreas,124,Pre-endocrine,Delta,scVelo,0.6565205619081462,0.4894758403493256,True
+pancreas,124,Pre-endocrine,Delta,scVelo_deterministic,1.4451529870254658,0.3478579893132311,True
+pancreas,124,Pre-endocrine,Delta,scVelo_dynamical,0.1642771349124544,-0.5073062448548391,True
+pancreas,124,Pre-endocrine,Delta,velocyto,-0.0462361496636537,-0.0004381280203989,True
+pancreas,124,Pre-endocrine,Delta,UniTVelo,-1.0450767303895856,0.0970291525387073,True
+pancreas,124,Pre-endocrine,Delta,cell2fate,0.2743702666371299,0.1003199806625724,True
+pancreas,124,Pre-endocrine,Delta,TopicVelo,-0.0722597148689382,0.6166589384805798,True
+pancreas,125,Pre-endocrine,Epsilon,BurstKin,4.065177738245832,0.5169802392606997,True
+pancreas,125,Pre-endocrine,Epsilon,scVelo,0.0624947722192274,-0.1302130237137232,True
+pancreas,125,Pre-endocrine,Epsilon,scVelo_deterministic,0.4215755529611387,0.2958241857350959,True
+pancreas,125,Pre-endocrine,Epsilon,scVelo_dynamical,0.2872741974314819,0.4754206409271787,True
+pancreas,125,Pre-endocrine,Epsilon,velocyto,-1.001647325554559,-0.178312910172208,True
+pancreas,125,Pre-endocrine,Epsilon,UniTVelo,-0.2678146897013414,-0.083801108431832,True
+pancreas,125,Pre-endocrine,Epsilon,cell2fate,0.0198696820350148,0.0785279799761592,True
+pancreas,125,Pre-endocrine,Epsilon,TopicVelo,-0.1913332118510699,-0.17023086034180984,True
+dentategyrus,32,Granule immature,Granule mature,BurstKin,1.0157970990913114,0.366366221865616,True
+dentategyrus,32,Granule immature,Granule mature,scVelo,-1.059179078100967,-0.0697859323675841,True
+dentategyrus,32,Granule immature,Granule mature,scVelo_deterministic,-0.8110577915935598,0.1016368821892184,True
+dentategyrus,32,Granule immature,Granule mature,scVelo_dynamical,-2.036435204917313,-0.2163297992224327,True
+dentategyrus,32,Granule immature,Granule mature,velocyto,-0.1371727212702488,0.4531309364245029,True
+dentategyrus,32,Granule immature,Granule mature,UniTVelo,0.3001279408955519,0.192274314743884,True
+dentategyrus,32,Granule immature,Granule mature,cell2fate,-0.1708755909239391,0.0513161913077305,True
+dentategyrus,32,Granule immature,Granule mature,TopicVelo,0.1430354057688816,0.5910226554746505,True
+dentategyrus,33,Neuroblast,Granule immature,BurstKin,-0.0007028026363526,0.10663018746961607,True
+dentategyrus,33,Neuroblast,Granule immature,scVelo,2.0159652930205247,0.5655207787493033,True
+dentategyrus,33,Neuroblast,Granule immature,scVelo_deterministic,1.3315422054284607,0.5214995371938248,True
+dentategyrus,33,Neuroblast,Granule immature,scVelo_dynamical,0.902685365019432,0.1490094867765305,True
+dentategyrus,33,Neuroblast,Granule immature,velocyto,1.0894571228976544,0.0821453882565168,True
+dentategyrus,33,Neuroblast,Granule immature,UniTVelo,-1.8202839679299088,-0.5919466044923825,True
+dentategyrus,33,Neuroblast,Granule immature,cell2fate,0.6637176315896297,0.1388840055063801,True
+dentategyrus,33,Neuroblast,Granule immature,TopicVelo,-0.119589641125576,0.3212311705977912,True
+dentategyrus,34,OPC,OL,BurstKin,0.9980186166332796,-0.7840945815508731,True
+dentategyrus,34,OPC,OL,scVelo,-6.939012235534511,-0.9594697868624856,True
+dentategyrus,34,OPC,OL,scVelo_deterministic,0.6626414671676925,0.1069277752298916,True
+dentategyrus,34,OPC,OL,scVelo_dynamical,2.0026670020339585,0.90607364808493,True
+dentategyrus,34,OPC,OL,velocyto,3.2363891330293915,0.6090613467387292,True
+dentategyrus,34,OPC,OL,UniTVelo,15.875155737079709,0.9420355590954776,True
+dentategyrus,34,OPC,OL,cell2fate,-0.3099479145398898,0.0958348411529518,True
+dentategyrus,34,OPC,OL,TopicVelo,0.6005867589970935,-0.9647028501463568,True
+dentategyrus,35,Radial Glia-like,nIPC,BurstKin,-2.8382703367377253,0.41033883389606773,True
+dentategyrus,35,Radial Glia-like,nIPC,scVelo,-3.123485590656663,-0.9988644451428456,True
+dentategyrus,35,Radial Glia-like,nIPC,scVelo_deterministic,-1.887575493084381,-0.99788352880466,True
+dentategyrus,35,Radial Glia-like,nIPC,scVelo_dynamical,14.342209670677,-0.9923929154754262,True
+dentategyrus,35,Radial Glia-like,nIPC,velocyto,-0.0727504558668429,0.9451349008496176,True
+dentategyrus,35,Radial Glia-like,nIPC,UniTVelo,-17.44585158723115,-0.997478332929898,True
+dentategyrus,35,Radial Glia-like,nIPC,cell2fate,0.3159610219621209,0.0477212333817776,True
+dentategyrus,35,Radial Glia-like,nIPC,TopicVelo,-1.1194029559236094,-0.05626779653804435,True
+dentategyrus,36,nIPC,Neuroblast,BurstKin,0.253331750799461,0.5805499481213108,True
+dentategyrus,36,nIPC,Neuroblast,scVelo,5.644513302208815,0.9550618297827888,True
+dentategyrus,36,nIPC,Neuroblast,scVelo_deterministic,3.327087288188621,0.8554534639630149,True
+dentategyrus,36,nIPC,Neuroblast,scVelo_dynamical,7.192378209383968,0.9351775491398936,True
+dentategyrus,36,nIPC,Neuroblast,velocyto,-0.1641239776508205,0.8510759435345708,True
+dentategyrus,36,nIPC,Neuroblast,UniTVelo,-4.542367592766908,-0.9109481965443972,True
+dentategyrus,36,nIPC,Neuroblast,cell2fate,0.4889795420689966,0.4106619276601585,True
+dentategyrus,36,nIPC,Neuroblast,TopicVelo,0.4101614806429584,0.8218394181384481,True
+erythroid,51,Blood progenitors 1,Blood progenitors 2,BurstKin,-0.2836541875438512,0.2671864711797295,True
+erythroid,51,Blood progenitors 1,Blood progenitors 2,scVelo,0.9000177096171148,0.061836560629102,True
+erythroid,51,Blood progenitors 1,Blood progenitors 2,scVelo_deterministic,0.9797629360490416,0.2224340701824706,True
+erythroid,51,Blood progenitors 1,Blood progenitors 2,scVelo_dynamical,0.3589568405746274,-0.0392174242598845,True
+erythroid,51,Blood progenitors 1,Blood progenitors 2,velocyto,0.2488474347899263,0.5353742500479618,True
+erythroid,51,Blood progenitors 1,Blood progenitors 2,UniTVelo,3.961336559241276,0.6079988622811078,True
+erythroid,51,Blood progenitors 1,Blood progenitors 2,cell2fate,-0.0065780445425982,0.0611001069091042,True
+erythroid,51,Blood progenitors 1,Blood progenitors 2,TopicVelo,-0.0419936357503463,0.8895486303082416,True
+erythroid,52,Blood progenitors 2,Erythroid1,BurstKin,0.7476988120155458,0.22140422229198606,True
+erythroid,52,Blood progenitors 2,Erythroid1,scVelo,0.497770472593463,0.2586796913179068,True
+erythroid,52,Blood progenitors 2,Erythroid1,scVelo_deterministic,0.5572066268089273,0.2424353434613808,True
+erythroid,52,Blood progenitors 2,Erythroid1,scVelo_dynamical,-1.5388407352822235,-0.6791853256813916,True
+erythroid,52,Blood progenitors 2,Erythroid1,velocyto,0.2669841385615849,0.210535350847252,True
+erythroid,52,Blood progenitors 2,Erythroid1,UniTVelo,4.118515668820566,0.7611036522170883,True
+erythroid,52,Blood progenitors 2,Erythroid1,cell2fate,0.1972720201084467,0.0693835793665312,True
+erythroid,52,Blood progenitors 2,Erythroid1,TopicVelo,-0.0370083408719201,0.43476501860520045,True
+erythroid,53,Erythroid1,Erythroid2,BurstKin,0.1228902258154747,0.10759334693886424,True
+erythroid,53,Erythroid1,Erythroid2,scVelo,0.2461441395807507,0.1280505990953437,True
+erythroid,53,Erythroid1,Erythroid2,scVelo_deterministic,0.1628094872584592,0.0740275284393281,True
+erythroid,53,Erythroid1,Erythroid2,scVelo_dynamical,-1.598686996533409,-0.4506692641136476,True
+erythroid,53,Erythroid1,Erythroid2,velocyto,0.1124110162976209,0.0311348069545782,True
+erythroid,53,Erythroid1,Erythroid2,UniTVelo,4.294432815350905,0.7601199007123306,True
+erythroid,53,Erythroid1,Erythroid2,cell2fate,0.0213852495184005,0.0729904836763132,True
+erythroid,53,Erythroid1,Erythroid2,TopicVelo,0.2534477947383379,0.5364024538228767,True
+erythroid,54,Erythroid2,Erythroid3,BurstKin,-0.8538315512807787,0.006884512516464576,True
+erythroid,54,Erythroid2,Erythroid3,scVelo,0.0591865192144302,-0.1772903210793022,True
+erythroid,54,Erythroid2,Erythroid3,scVelo_deterministic,-0.4117843073963489,-0.3306854586806572,True
+erythroid,54,Erythroid2,Erythroid3,scVelo_dynamical,-0.5522815579041565,-0.4699440469056253,True
+erythroid,54,Erythroid2,Erythroid3,velocyto,-0.2459747512077383,0.1506436212241026,True
+erythroid,54,Erythroid2,Erythroid3,UniTVelo,3.906928829378799,0.7640894312769614,True
+erythroid,54,Erythroid2,Erythroid3,cell2fate,0.3674469669549546,0.1157578984964398,True
+erythroid,54,Erythroid2,Erythroid3,TopicVelo,0.1890332945717969,0.49826069531747325,True
+gastrulation,61,Anterior Primitive Streak,Def. endoderm,BurstKin,1.6793210469224156,0.3553415989939325,True
+gastrulation,61,Anterior Primitive Streak,Def. endoderm,scVelo,1.052493730154489,0.4565888198902057,True
+gastrulation,61,Anterior Primitive Streak,Def. endoderm,scVelo_deterministic,0.8088038133227348,0.4112059258627434,True
+gastrulation,61,Anterior Primitive Streak,Def. endoderm,scVelo_dynamical,1.9216851814740483,0.4515326992046307,True
+gastrulation,61,Anterior Primitive Streak,Def. endoderm,velocyto,1.3120007132741158,0.4949945694700375,True
+gastrulation,61,Anterior Primitive Streak,Def. endoderm,UniTVelo,-2.457106280072073,-0.4577577199533269,True
+gastrulation,61,Anterior Primitive Streak,Def. endoderm,cell2fate,-0.0176373294440654,-0.101230664600543,True
+gastrulation,61,Anterior Primitive Streak,Def. endoderm,TopicVelo,0.2369384195003848,-0.5337441118005192,True
+gastrulation,62,Blood progenitors 1,Blood progenitors 2,BurstKin,1.4208577631229322,0.6357337075231246,True
+gastrulation,62,Blood progenitors 1,Blood progenitors 2,scVelo,0.7557543380703874,0.2506800585771447,True
+gastrulation,62,Blood progenitors 1,Blood progenitors 2,scVelo_deterministic,0.3044190287833216,-0.0723628814673039,True
+gastrulation,62,Blood progenitors 1,Blood progenitors 2,scVelo_dynamical,-0.2451904817817337,-0.5352416104488057,True
+gastrulation,62,Blood progenitors 1,Blood progenitors 2,velocyto,-0.1242209051299732,0.3546089589842578,True
+gastrulation,62,Blood progenitors 1,Blood progenitors 2,UniTVelo,4.029902095353958,0.8832511802515534,True
+gastrulation,62,Blood progenitors 1,Blood progenitors 2,cell2fate,0.2275548368713638,0.0643980547471721,True
+gastrulation,62,Blood progenitors 1,Blood progenitors 2,TopicVelo,-0.1577890530471463,-0.48407949047625637,True
+gastrulation,64,Caudal epiblast,Caudal neurectoderm,BurstKin,-1.5615374387884968,-0.3235839887773523,True
+gastrulation,64,Caudal epiblast,Caudal neurectoderm,scVelo,-0.3689083517635768,-0.5508868230505458,True
+gastrulation,64,Caudal epiblast,Caudal neurectoderm,scVelo_deterministic,-0.2540053263715255,-0.4153520709545105,True
+gastrulation,64,Caudal epiblast,Caudal neurectoderm,scVelo_dynamical,-2.941789512468416,-0.7188010602846228,True
+gastrulation,64,Caudal epiblast,Caudal neurectoderm,velocyto,-0.4541159741332563,0.1124656049558329,True
+gastrulation,64,Caudal epiblast,Caudal neurectoderm,UniTVelo,2.759879673743459,0.6895406372625982,True
+gastrulation,64,Caudal epiblast,Caudal neurectoderm,cell2fate,0.1763185575759469,0.0833149603261368,True
+gastrulation,64,Caudal epiblast,Caudal neurectoderm,TopicVelo,0.3051959039755457,0.4600446955195147,True
+gastrulation,65,Def. endoderm,Gut,BurstKin,1.0270289492903684,0.26946245844748196,True
+gastrulation,65,Def. endoderm,Gut,scVelo,0.75565564966042,0.585658122228096,True
+gastrulation,65,Def. endoderm,Gut,scVelo_deterministic,0.8436530049247586,0.5899625425780533,True
+gastrulation,65,Def. endoderm,Gut,scVelo_dynamical,2.6273770152913225,0.6600538685976906,True
+gastrulation,65,Def. endoderm,Gut,velocyto,0.9986073951899668,0.4765520059741537,True
+gastrulation,65,Def. endoderm,Gut,UniTVelo,-2.9285453370397923,-0.6510948901251132,True
+gastrulation,65,Def. endoderm,Gut,cell2fate,-0.3812016187656764,-0.1487875958692373,True
+gastrulation,65,Def. endoderm,Gut,TopicVelo,-0.0261957026511299,-0.3622916432230069,True
+gastrulation,66,Epiblast,Primitive Streak,BurstKin,1.9435583949702424,0.39622713470563686,True
+gastrulation,66,Epiblast,Primitive Streak,scVelo,-0.2314482565408268,0.1703381145424224,True
+gastrulation,66,Epiblast,Primitive Streak,scVelo_deterministic,0.0053928673861432,0.1988267657743386,True
+gastrulation,66,Epiblast,Primitive Streak,scVelo_dynamical,2.6069282150324145,0.518060161280648,True
+gastrulation,66,Epiblast,Primitive Streak,velocyto,-0.0115504138968957,0.2458320039510479,True
+gastrulation,66,Epiblast,Primitive Streak,UniTVelo,-4.005662269148819,-0.6687727998646825,True
+gastrulation,66,Epiblast,Primitive Streak,cell2fate,0.0545792888767712,0.0221995316660253,True
+gastrulation,66,Epiblast,Primitive Streak,TopicVelo,-0.074770167315533,0.8109494104960883,True
+gastrulation,67,ExE mesoderm,Allantois,BurstKin,0.4964311879751875,-0.0671806922463068,True
+gastrulation,67,ExE mesoderm,Allantois,scVelo,0.2061905627585031,0.7281435385377095,True
+gastrulation,67,ExE mesoderm,Allantois,scVelo_deterministic,-0.0339019087843635,0.5467935544874505,True
+gastrulation,67,ExE mesoderm,Allantois,scVelo_dynamical,1.3654824528245837,0.5444375550664872,True
+gastrulation,67,ExE mesoderm,Allantois,velocyto,-0.2004865390198847,0.0958695810261395,True
+gastrulation,67,ExE mesoderm,Allantois,UniTVelo,-2.460158715779849,-0.7593162664023394,True
+gastrulation,67,ExE mesoderm,Allantois,cell2fate,0.7645295109332125,-0.0913050563510059,True
+gastrulation,67,ExE mesoderm,Allantois,TopicVelo,0.4611771227879314,-0.30008980191096063,True
+gastrulation,68,Haematoendothelial progenitors,Blood progenitors 1,BurstKin,1.685875006487004,0.7311108635747015,True
+gastrulation,68,Haematoendothelial progenitors,Blood progenitors 1,scVelo,1.004192211921936,0.6328221591430807,True
+gastrulation,68,Haematoendothelial progenitors,Blood progenitors 1,scVelo_deterministic,0.8573075888135105,0.3721749518044094,True
+gastrulation,68,Haematoendothelial progenitors,Blood progenitors 1,scVelo_dynamical,0.5914891194151716,0.4258548044609563,True
+gastrulation,68,Haematoendothelial progenitors,Blood progenitors 1,velocyto,0.7038501119433015,0.3843742058216774,True
+gastrulation,68,Haematoendothelial progenitors,Blood progenitors 1,UniTVelo,3.1017609492818483,0.6882648763033599,True
+gastrulation,68,Haematoendothelial progenitors,Blood progenitors 1,cell2fate,0.0897295942243337,0.0507300402588635,True
+gastrulation,68,Haematoendothelial progenitors,Blood progenitors 1,TopicVelo,0.218478193340645,-0.21522446462749661,True
+gastrulation,69,Nascent mesoderm,Mixed mesoderm,BurstKin,1.4638293998156555,0.3662641723522219,True
+gastrulation,69,Nascent mesoderm,Mixed mesoderm,scVelo,0.3572365456697328,0.449848827436169,True
+gastrulation,69,Nascent mesoderm,Mixed mesoderm,scVelo_deterministic,0.360580087287587,0.3734589313195198,True
+gastrulation,69,Nascent mesoderm,Mixed mesoderm,scVelo_dynamical,1.465645614579185,0.4819386445325838,True
+gastrulation,69,Nascent mesoderm,Mixed mesoderm,velocyto,0.7155514344970735,0.2936035400846429,True
+gastrulation,69,Nascent mesoderm,Mixed mesoderm,UniTVelo,-1.8000863507361964,-0.4987038949956952,True
+gastrulation,69,Nascent mesoderm,Mixed mesoderm,cell2fate,-0.1537954106398322,0.0006008065244077,True
+gastrulation,69,Nascent mesoderm,Mixed mesoderm,TopicVelo,0.0626283965001623,0.11241610667497007,True
+gastrulation,70,Primitive Streak,Nascent mesoderm,BurstKin,2.924983351912931,0.6682214326504231,True
+gastrulation,70,Primitive Streak,Nascent mesoderm,scVelo,1.9547445018880347,0.7420263638969259,True
+gastrulation,70,Primitive Streak,Nascent mesoderm,scVelo_deterministic,1.7281325961369227,0.630868939804788,True
+gastrulation,70,Primitive Streak,Nascent mesoderm,scVelo_dynamical,2.262384385434945,0.7895008563884811,True
+gastrulation,70,Primitive Streak,Nascent mesoderm,velocyto,1.4275567986971007,0.478487766838555,True
+gastrulation,70,Primitive Streak,Nascent mesoderm,UniTVelo,-5.121778965767321,-0.8680686874691522,True
+gastrulation,70,Primitive Streak,Nascent mesoderm,cell2fate,-0.1366656097215378,0.1035595765346871,True
+gastrulation,70,Primitive Streak,Nascent mesoderm,TopicVelo,-0.5407790406950778,-0.23620688409512178,True
+gastrulation,71,Visceral endoderm,Gut,BurstKin,1.033636108019807,0.7029717254422305,True
+gastrulation,71,Visceral endoderm,Gut,scVelo,0.2930897548359207,0.2141625212455476,True
+gastrulation,71,Visceral endoderm,Gut,scVelo_deterministic,0.1335184331593644,0.1044989927280598,True
+gastrulation,71,Visceral endoderm,Gut,scVelo_dynamical,0.5151367235354298,0.5719706273486533,True
+gastrulation,71,Visceral endoderm,Gut,velocyto,-0.3563286628972568,-0.0596663397043302,True
+gastrulation,71,Visceral endoderm,Gut,UniTVelo,5.94941770451299,0.8314511636442372,True
+gastrulation,71,Visceral endoderm,Gut,cell2fate,1.3832772523514736,0.3772508191460743,True
+gastrulation,71,Visceral endoderm,Gut,TopicVelo,0.0555794057128807,0.765205316448964,True
+bonemarrow,1,Ery_1,Ery_2,BurstKin,1.5208433408764268,0.44280185173109277,True
+bonemarrow,1,Ery_1,Ery_2,scVelo,-0.6238065252094193,-0.580288159992408,True
+bonemarrow,1,Ery_1,Ery_2,scVelo_deterministic,-0.3833141915358397,-0.5087530596709002,True
+bonemarrow,1,Ery_1,Ery_2,scVelo_dynamical,-0.4031662020669411,-0.5273125924719025,True
+bonemarrow,1,Ery_1,Ery_2,velocyto,-1.2285238393135804,-0.3992721704459069,True
+bonemarrow,1,Ery_1,Ery_2,UniTVelo,2.0515550786260373,0.626479528383173,True
+bonemarrow,1,Ery_1,Ery_2,cell2fate,0.3812875186725083,0.1497777095333612,True
+bonemarrow,1,Ery_1,Ery_2,TopicVelo,-0.8228595897415873,-0.2588823030358727,True
+bonemarrow,2,HSC_1,Precursors,BurstKin,-0.1840555613548925,-0.3037877793103731,True
+bonemarrow,2,HSC_1,Precursors,scVelo,-2.2889840264710064,-0.680213694533579,True
+bonemarrow,2,HSC_1,Precursors,scVelo_deterministic,-2.338169119530274,-0.5939394638778044,True
+bonemarrow,2,HSC_1,Precursors,scVelo_dynamical,-2.244131793588008,-0.5683408202566854,True
+bonemarrow,2,HSC_1,Precursors,velocyto,-1.7559704013840352,-0.1311451703091562,True
+bonemarrow,2,HSC_1,Precursors,UniTVelo,0.0208834467099248,-0.1874268850147722,True
+bonemarrow,2,HSC_1,Precursors,cell2fate,0.1068767827836134,0.1314877074321684,True
+bonemarrow,2,HSC_1,Precursors,TopicVelo,0.1841878239385566,0.3583737452729669,True
+bonemarrow,3,Mono_1,Mono_2,BurstKin,0.5329211137702017,0.34832015278977074,True
+bonemarrow,3,Mono_1,Mono_2,scVelo,0.5969418622204898,0.3812560429197423,True
+bonemarrow,3,Mono_1,Mono_2,scVelo_deterministic,0.5157008514680367,0.4042581177172871,True
+bonemarrow,3,Mono_1,Mono_2,scVelo_dynamical,0.4868757887356374,0.2979966549939167,True
+bonemarrow,3,Mono_1,Mono_2,velocyto,0.3191189544552195,0.3891679211778123,True
+bonemarrow,3,Mono_1,Mono_2,UniTVelo,-0.7451530510093834,-0.3750476142383278,True
+bonemarrow,3,Mono_1,Mono_2,cell2fate,-0.036467113161997,0.0806680529387085,True
+bonemarrow,3,Mono_1,Mono_2,TopicVelo,-0.7539095893895185,-0.16804223412313193,True
+bonemarrow,4,Precursors,CLP,BurstKin,6.485715537241725,-0.14525629918599875,True
+bonemarrow,4,Precursors,CLP,scVelo,11.041064579111897,0.9617940272397996,True
+bonemarrow,4,Precursors,CLP,scVelo_deterministic,10.528718645407512,0.9394465544768296,True
+bonemarrow,4,Precursors,CLP,scVelo_dynamical,10.524253491119632,0.9028406696839312,True
+bonemarrow,4,Precursors,CLP,velocyto,1.901674739748413,0.6969072847642166,True
+bonemarrow,4,Precursors,CLP,UniTVelo,-10.326970231170383,-0.5115994181536389,True
+bonemarrow,4,Precursors,CLP,cell2fate,-9.65917350370419,,False
+bonemarrow,4,Precursors,CLP,TopicVelo,-3.330280766369108,-0.8193816620161605,True
+bonemarrow,5,Precursors,Ery_1,BurstKin,0.1479451767427365,0.32287293729543987,True
+bonemarrow,5,Precursors,Ery_1,scVelo,0.8134520069050242,0.525435779864949,True
+bonemarrow,5,Precursors,Ery_1,scVelo_deterministic,1.2060420533314975,0.628539475161229,True
+bonemarrow,5,Precursors,Ery_1,scVelo_dynamical,1.2740037672928497,0.6357747401643947,True
+bonemarrow,5,Precursors,Ery_1,velocyto,0.5852551347652367,0.1054271562992326,True
+bonemarrow,5,Precursors,Ery_1,UniTVelo,5.33797865077602,0.8319544466647976,True
+bonemarrow,5,Precursors,Ery_1,cell2fate,0.6220121821639528,0.3269764064723939,True
+bonemarrow,5,Precursors,Ery_1,TopicVelo,-0.137832530397913,-0.30997329000949686,True
+bonemarrow,6,Precursors,Mono_1,BurstKin,0.2568774151743347,0.037066799337295994,True
+bonemarrow,6,Precursors,Mono_1,scVelo,-0.5660497132389259,-0.4007339354395376,True
+bonemarrow,6,Precursors,Mono_1,scVelo_deterministic,-0.803722544080545,-0.3925659193420025,True
+bonemarrow,6,Precursors,Mono_1,scVelo_dynamical,-0.4402142187858547,-0.3470730120549812,True
+bonemarrow,6,Precursors,Mono_1,velocyto,-0.3395246907013841,-0.1010877693613118,True
+bonemarrow,6,Precursors,Mono_1,UniTVelo,-0.736356514715301,-0.1776761173773476,True
+bonemarrow,6,Precursors,Mono_1,cell2fate,-0.0749855100984625,0.0625382616315397,True
+bonemarrow,6,Precursors,Mono_1,TopicVelo,0.6750515047683242,0.18843081418076538,True

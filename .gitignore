@@ -1,0 +1,34 @@
+# Large data and objects (not distributed)
+download/
+data/
+*.npz
+*.npy
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.rds
+*.RData
+*.pkl
+*.pt
+*.ckpt
+
+# Generated outputs
+*/figures/
+analysis/**/figures/
+*/logs/
+analysis/si_figures/figures/
+**/results/matrices/
+**/cache/
+**/tmp/
+tmp/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.Rproj.user/
+renv/library/

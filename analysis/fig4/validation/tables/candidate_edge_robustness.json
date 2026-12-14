@@ -1,0 +1,59 @@
+{
+  "baseline": {
+    "Primitive Streak->Def. endoderm": 6.213992194246584,
+    "Nascent mesoderm->Intermediate mesoderm": 3.685114356124188,
+    "Caudal epiblast->Intermediate mesoderm": 6.102733284019243
+  },
+  "bootstrap": {
+    "Primitive Streak->Def. endoderm": {
+      "n": 1000,
+      "median": 6.161709433961347,
+      "lo": 4.562002093348801,
+      "hi": 8.467651550841504,
+      "frac_ratio_gt1": 1.0
+    },
+    "Nascent mesoderm->Intermediate mesoderm": {
+      "n": 1000,
+      "median": 3.69678823402721,
+      "lo": 2.9371828639484785,
+      "hi": 4.622385549902908,
+      "frac_ratio_gt1": 1.0
+    },
+    "Caudal epiblast->Intermediate mesoderm": {
+      "n": 1000,
+      "median": 6.129732118222895,
+      "lo": 4.636881308115831,
+      "hi": 8.196112297762282,
+      "frac_ratio_gt1": 1.0
+    }
+  },
+  "permutation": {
+    "Primitive Streak->Def. endoderm": {
+      "n": 500,
+      "obs": 6.213992194246584,
+      "median": 0.9985426244232473,
+      "lo": 0.9404928148531828,
+      "hi": 1.0573294827407878,
+      "p_upper": 0.001996007984031936
+    },
+    "Nascent mesoderm->Intermediate mesoderm": {
+      "n": 500,
+      "obs": 3.685114356124188,
+      "median": 0.9993177181647241,
+      "lo": 0.9457671262312451,
+      "hi": 1.0626356435831095,
+      "p_upper": 0.001996007984031936
+    },
+    "Caudal epiblast->Intermediate mesoderm": {
+      "n": 500,
+      "obs": 6.102733284019243,
+      "median": 1.0000926949578235,
+      "lo": 0.9403566666023361,
+      "hi": 1.0579708661924114,
+      "p_upper": 0.001996007984031936
+    }
+  },
+  "n_boot": 1000,
+  "n_perm": 500,
+  "seed": 20261120
+}
